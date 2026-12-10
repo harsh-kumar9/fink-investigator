@@ -1,0 +1,467 @@
+{
+  "name": "J224136.29-125344.6",
+  "later_undercovered_visits": [
+    {
+      "half_year_index": 15,
+      "median_mjd": 59891.73931243,
+      "matched_frames": 12,
+      "eligible_scans": 5,
+      "median_frame_snr": 9.45
+    },
+    {
+      "half_year_index": 16,
+      "median_mjd": 60092.82991959,
+      "matched_frames": 11,
+      "eligible_scans": 4,
+      "median_frame_snr": 9.7
+    },
+    {
+      "half_year_index": 17,
+      "median_mjd": 60256.02076167,
+      "matched_frames": 11,
+      "eligible_scans": 4,
+      "median_frame_snr": 8.7
+    },
+    {
+      "half_year_index": 18,
+      "median_mjd": 60456.9767649,
+      "matched_frames": 11,
+      "eligible_scans": 2,
+      "median_frame_snr": 8.7
+    }
+  ],
+  "field": "ZTF21abkqzgr",
+  "source_matches": 245,
+  "quality_scans": 168,
+  "eligible_visits": 17,
+  "max_abs_season_offset_days": 20.062,
+  "seasons": {
+    "A": {
+      "n_visits": 9,
+      "median_mag": 14.62,
+      "typical_excluding_extreme": 14.63675,
+      "bright_mjd": 57170.64128966,
+      "faint_mjd": 59728.667557830006,
+      "contrast_select": 0.4555000000000007,
+      "contrast_check": 0.48099999999999987,
+      "w1_position_spearman": {
+        "east": -0.01667,
+        "north": -0.4,
+        "radius": 0.36667
+      }
+    },
+    "B": {
+      "n_visits": 8,
+      "median_mag": 14.6085,
+      "typical_excluding_extreme": 14.594,
+      "bright_mjd": 56986.94243224,
+      "faint_mjd": 59524.70456269,
+      "contrast_select": 0.4740000000000002,
+      "contrast_check": 0.3849999999999998,
+      "w1_position_spearman": {
+        "east": -0.13174,
+        "north": -0.42857,
+        "radius": 0.78571
+      }
+    }
+  },
+  "pair": {
+    "bright": {
+      "n": 11,
+      "mjd": 57170.64128966,
+      "mag": 14.437,
+      "east": 0.03228464032748326,
+      "north": -0.02448000000470074,
+      "radius": 0.040516273289940015,
+      "median_scan_radius": 0.23271068620687196,
+      "select": 14.439499999999999,
+      "check": 14.366,
+      "half_year_index": 0,
+      "season": "A",
+      "offset_days": 0.0,
+      "east_detrended": 0.03228464032748326,
+      "north_detrended": -0.02448000000470074
+    },
+    "faint": {
+      "n": 6,
+      "mjd": 59524.70456269,
+      "mag": 14.905999999999999,
+      "east": 0.17546000131146788,
+      "north": -0.06570000000039045,
+      "radius": 0.1873571510785527,
+      "median_scan_radius": 0.5490761494937009,
+      "select": 14.923,
+      "check": 14.889,
+      "half_year_index": 13,
+      "season": "B",
+      "offset_days": -20.062,
+      "east_detrended": 0.23780633700286613,
+      "north_detrended": 0.01780834878396652
+    },
+    "centroid_shift_arcsec": 0.14899084667367646,
+    "detrended_shift_arcsec": 0.20982724381643117,
+    "shift_projection_toward_nearest_arcsec": -0.11192160976793891,
+    "centered_scan_cuts_arcsec": {
+      "0.3": {
+        "bright": {
+          "n": 8,
+          "mag": 14.433499999999999
+        },
+        "faint": {
+          "n": 1,
+          "mag": 15.072
+        },
+        "contrast": 0.6385000000000005
+      },
+      "0.5": {
+        "bright": {
+          "n": 11,
+          "mag": 14.437
+        },
+        "faint": {
+          "n": 3,
+          "mag": 14.923
+        },
+        "contrast": 0.48600000000000065
+      },
+      "0.8": {
+        "bright": {
+          "n": 11,
+          "mag": 14.437
+        },
+        "faint": {
+          "n": 6,
+          "mag": 14.905999999999999
+        },
+        "contrast": 0.4689999999999994
+      },
+      "2.5": {
+        "bright": {
+          "n": 11,
+          "mag": 14.437
+        },
+        "faint": {
+          "n": 6,
+          "mag": 14.905999999999999
+        },
+        "contrast": 0.4689999999999994
+      }
+    }
+  },
+  "catalog_neighbors": [
+    {
+      "name": "J224135.19-125352.2",
+      "east": -16.09670052440729,
+      "north": -7.589880000005422,
+      "separation_arcsec": 17.796349237608712,
+      "w1": "15.526"
+    },
+    {
+      "name": "J224137.31-125402.5",
+      "east": 14.93094427539229,
+      "north": -17.847720000001033,
+      "separation_arcsec": 23.269598323849657,
+      "w1": "16.331"
+    },
+    {
+      "name": "J224139.10-125351.3",
+      "east": 41.09343415740244,
+      "north": -6.663960000005176,
+      "separation_arcsec": 41.630261754286856,
+      "w1": "16.558"
+    },
+    {
+      "name": "J224134.87-125422.7",
+      "east": -20.656555039611565,
+      "north": -38.044440000005864,
+      "separation_arcsec": 43.290561107688916,
+      "w1": "17.517"
+    },
+    {
+      "name": "J224139.00-125311.9",
+      "east": 39.65080202622938,
+      "north": 32.686559999999076,
+      "separation_arcsec": 51.38674251163208,
+      "w1": "13.147"
+    }
+  ],
+  "w1_position_spearman": {
+    "east": -0.08093,
+    "north": -0.44608,
+    "radius": 0.61275
+  },
+  "visits": [
+    {
+      "n": 9,
+      "mjd": 56808.82971146,
+      "mag": 14.489,
+      "east": -0.005263800127113007,
+      "north": 0.033119999996955585,
+      "radius": 0.033535682363365335,
+      "median_scan_radius": 0.22210139447309332,
+      "select": 14.489,
+      "check": 14.488,
+      "half_year_index": -2,
+      "season": "A",
+      "offset_days": 3.438,
+      "east_detrended": -0.014846221453646512,
+      "north_detrended": 0.020285048696919137
+    },
+    {
+      "n": 10,
+      "mjd": 56986.94243224,
+      "mag": 14.487,
+      "east": -0.0312318801823757,
+      "north": -0.05742000000275027,
+      "radius": 0.06536426194827043,
+      "median_scan_radius": 0.28436827697568534,
+      "select": 14.449,
+      "check": 14.504,
+      "half_year_index": -1,
+      "season": "B",
+      "offset_days": -1.074,
+      "east_detrended": -0.0360970640379023,
+      "north_detrended": -0.06393655732407158
+    },
+    {
+      "n": 11,
+      "mjd": 57170.64128966,
+      "mag": 14.437,
+      "east": 0.03228464032748326,
+      "north": -0.02448000000470074,
+      "radius": 0.040516273289940015,
+      "median_scan_radius": 0.23271068620687196,
+      "select": 14.439499999999999,
+      "check": 14.366,
+      "half_year_index": 0,
+      "season": "A",
+      "offset_days": 0.0,
+      "east_detrended": 0.03228464032748326,
+      "north_detrended": -0.02448000000470074
+    },
+    {
+      "n": 11,
+      "mjd": 57348.90261885,
+      "mag": 14.58,
+      "east": 0.024564400127752524,
+      "north": 0.0896399999987807,
+      "radius": 0.09294481886268718,
+      "median_scan_radius": 0.3758621735496611,
+      "select": 14.527999999999999,
+      "check": 14.596,
+      "half_year_index": 1,
+      "season": "B",
+      "offset_days": -4.364,
+      "east_detrended": 0.02928557342746987,
+      "north_detrended": 0.09596366573169055
+    },
+    {
+      "n": 8,
+      "mjd": 57534.895388029996,
+      "mag": 14.5785,
+      "east": -0.1472109411246575,
+      "north": -0.09162000000273451,
+      "radius": 0.17339344159254827,
+      "median_scan_radius": 0.27501115523414627,
+      "select": 14.5225,
+      "check": 14.5985,
+      "half_year_index": 2,
+      "season": "A",
+      "offset_days": -0.996,
+      "east_detrended": -0.13756383072022366,
+      "north_detrended": -0.07869840242236847
+    },
+    {
+      "n": 9,
+      "mjd": 57708.00718407,
+      "mag": 14.57,
+      "east": 0.024564400127752524,
+      "north": -0.0424800000040193,
+      "radius": 0.049070970583205385,
+      "median_scan_radius": 0.14159221685121487,
+      "select": 14.53,
+      "check": 14.573,
+      "half_year_index": 3,
+      "season": "B",
+      "offset_days": -10.509,
+      "east_detrended": 0.03879630069976705,
+      "north_detrended": -0.023417411903977198
+    },
+    {
+      "n": 9,
+      "mjd": 57901.75546731,
+      "mag": 14.59,
+      "east": -0.005965639991130628,
+      "north": 0.015119999997637024,
+      "radius": 0.016254330513199265,
+      "median_scan_radius": 0.31031266145894776,
+      "select": 14.561,
+      "check": 14.6675,
+      "half_year_index": 4,
+      "season": "A",
+      "offset_days": 0.614,
+      "east_detrended": 0.013397599081809382,
+      "north_detrended": 0.04105564006639339
+    },
+    {
+      "n": 10,
+      "mjd": 58068.566420560004,
+      "mag": 14.636,
+      "east": -0.16703792134745699,
+      "north": -0.013860000002097195,
+      "radius": 0.16761195293933354,
+      "median_scan_radius": 0.26896069201981254,
+      "select": 14.654,
+      "check": 14.561,
+      "half_year_index": 5,
+      "season": "B",
+      "offset_days": -15.2,
+      "east_detrended": -0.14325676717109645,
+      "north_detrended": 0.017993113664181597
+    },
+    {
+      "n": 10,
+      "mjd": 58266.000055625,
+      "mag": 14.653500000000001,
+      "east": -0.12580482093354034,
+      "north": -0.03726000000376928,
+      "radius": 0.13120655688798877,
+      "median_scan_radius": 0.27904021118967615,
+      "select": 14.667,
+      "check": 14.583,
+      "half_year_index": 6,
+      "season": "A",
+      "offset_days": -0.391,
+      "east_detrended": -0.09679472332581161,
+      "north_detrended": 0.0015969002844169952
+    },
+    {
+      "n": 10,
+      "mjd": 58429.231112495,
+      "mag": 14.623000000000001,
+      "east": -0.0038601200499966404,
+      "north": -0.05022000000334259,
+      "radius": 0.05036813404461313,
+      "median_scan_radius": 0.3659303299750478,
+      "select": 14.627,
+      "check": 14.619,
+      "half_year_index": 7,
+      "season": "B",
+      "offset_days": -19.785,
+      "east_detrended": 0.029473080672025018,
+      "north_detrended": -0.005572619830563487
+    },
+    {
+      "n": 9,
+      "mjd": 58633.23086581,
+      "mag": 14.671,
+      "east": -0.0733422805011175,
+      "north": -0.08118000000223446,
+      "radius": 0.1094042161411862,
+      "median_scan_radius": 0.2493357415912051,
+      "select": 14.605,
+      "check": 14.72625,
+      "half_year_index": 8,
+      "season": "A",
+      "offset_days": 1.59,
+      "east_detrended": -0.03460623557908889,
+      "north_detrended": -0.029295905868991286
+    },
+    {
+      "n": 9,
+      "mjd": 58796.34020994,
+      "mag": 14.594,
+      "east": -0.1108907208559763,
+      "north": 0.006479999998987296,
+      "radius": 0.11107989184341571,
+      "median_scan_radius": 0.25667049376970974,
+      "select": 14.594,
+      "check": 14.6005,
+      "half_year_index": 9,
+      "season": "B",
+      "offset_days": -17.926,
+      "east_detrended": -0.06783479632831443,
+      "north_detrended": 0.06415025636314765
+    },
+    {
+      "n": 9,
+      "mjd": 58997.36250885,
+      "mag": 14.62,
+      "east": -0.11650544096496684,
+      "north": -0.16452000000413136,
+      "radius": 0.20159451425026614,
+      "median_scan_radius": 0.47999934486142753,
+      "select": 14.612,
+      "check": 14.6465,
+      "half_year_index": 10,
+      "season": "A",
+      "offset_days": 0.471,
+      "east_detrended": -0.06812552881433519,
+      "north_detrended": -0.09971865228693258
+    },
+    {
+      "n": 11,
+      "mjd": 59160.61423844,
+      "mag": 14.67,
+      "east": -0.19054956142983945,
+      "north": -0.15912000000497528,
+      "radius": 0.24825049801095564,
+      "median_scan_radius": 0.454227935487837,
+      "select": 14.655000000000001,
+      "check": 14.697,
+      "half_year_index": 11,
+      "season": "B",
+      "offset_days": -18.902,
+      "east_detrended": -0.1378459986569715,
+      "north_detrended": -0.08852743905640734
+    },
+    {
+      "n": 6,
+      "mjd": 59361.48353974,
+      "mag": 14.858,
+      "east": -0.09492386073304217,
+      "north": -0.0703800000039223,
+      "radius": 0.11816887803909322,
+      "median_scan_radius": 0.3911719171223046,
+      "select": 14.886,
+      "check": 14.844,
+      "half_year_index": 12,
+      "season": "A",
+      "offset_days": -0.658,
+      "east_detrended": -0.03690036241195632,
+      "north_detrended": 0.007338224840433727
+    },
+    {
+      "n": 6,
+      "mjd": 59524.70456269,
+      "mag": 14.905999999999999,
+      "east": 0.17546000131146788,
+      "north": -0.06570000000039045,
+      "radius": 0.1873571510785527,
+      "median_scan_radius": 0.5490761494937009,
+      "select": 14.923,
+      "check": 14.889,
+      "half_year_index": 13,
+      "season": "B",
+      "offset_days": -20.062,
+      "east_detrended": 0.23780633700286613,
+      "north_detrended": 0.01780834878396652
+    },
+    {
+      "n": 6,
+      "mjd": 59728.667557830006,
+      "mag": 14.870999999999999,
+      "east": 0.12124286086991988,
+      "north": -0.0725400000003873,
+      "radius": 0.1412865277086918,
+      "median_scan_radius": 0.46336784096457384,
+      "select": 14.895,
+      "check": 14.847,
+      "half_year_index": 14,
+      "season": "A",
+      "offset_days": 1.276,
+      "east_detrended": 0.188991067237145,
+      "north_detrended": 0.018203758780120885
+    }
+  ]
+}

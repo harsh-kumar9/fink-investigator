@@ -1,0 +1,5 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10+designation%2Cra%2Cdec%2Cvartype%2Cperiod1%2Cperiod2%2Csuspect_period%2Cperiod_significance+FROM+varwiseext+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C124.1712104%2C10.3422042%2C0.0014%29%29%3D1",
+  "sha256_uncompressed": "42cc2cfb786ad6149171059ee6077c22a9ea2de06fafed767cb0ec48fd4c3bee",
+  "retrieved_utc": "2026-12-10T18:59:33+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=allwise_p3as_psd&spatial=cone&objstr=124.1712104+10.3422042&radius=160&radunits=arcsec&outfmt=1&selcols=designation%2Cra%2Cdec%2Cw1mpro%2Cw2mpro%2Cw1snr%2Cw2snr%2Cvar_flg%2Ccc_flags%2Cext_flg%2Cnb",
+  "rows": 78,
+  "sha256_uncompressed": "1c41f25fc41f7a894f39dc1c75dcc2fd2a2d738c9b7658d332f867a6e96a1c49",
+  "retrieved_utc": "2026-12-10T18:54:23+00:00"
+}

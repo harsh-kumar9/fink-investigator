@@ -80,7 +80,7 @@ def table(name, center, kind, fetch=False):
     new = fetch and not receipt.exists()
     if new:
         raw = subprocess.check_output(
-            ["curl", "-fsSL", "--max-time", "70", "--max-filesize", "25000000", url]
+            ["curl", "-fsSL", "--max-time", "180", "--max-filesize", "25000000", url]
         )
         if b"RowsRetrieved" not in raw[:500]:
             raise ValueError(f"Invalid Gator response {raw[:160]!r}")

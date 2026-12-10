@@ -16,6 +16,10 @@ For a faint source present in the reference image, compare the signed difference
 
 The first three rows have label-blind routing rules. The fourth has a separate centroid search. The last is a recovery procedure for candidates encountered anywhere in the pipeline. A route score sets review order. It is neither a probability of discovery nor an astrophysical classification.
 
+## Search around an alert
+
+Use the pointing as a field center and hide the alert. Sample a second survey by sky position, record all exclusions, and choose the comparison dates on one group of scans. Measure those dates on another group before consulting the object names. Then check whether the signal survives a change in observing season, a tighter match and a second instrument. In [19 NEOWISE fields](experiments/infrared-neighbors/README.md), nine sources without a nearby SIMBAD or VarWISE entry passed the first threshold and none passed the second. The one overall recovery appeared only in the newer variability catalog of those two. Archive coverage and catalog age matter when evaluating novelty.
+
 ## Resume the 2025 and 2024 queues
 
 The fifth round used the final eligible recent-onset source in the 2025 sample. **53 unique positions remain** on the recurrent and fading routes. The 2024 cohort has **seven unique positions** left after two packets. All eligible recent-onset sources in both samples have been reviewed. The two commands below advance the respective queues and preserve their original ranks. [Fifth-round findings](experiments/compass-2025/batch-5/README.md) · [2025 queue](experiments/compass-2025/batch-5/results/report.md) · [2024 findings and queue](experiments/compass-2024/batch-2/README.md)

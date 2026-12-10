@@ -15,6 +15,7 @@ verify-compass:
 	$(PYTHON) experiments/compass-2025/batch-5/verify.py
 	$(PYTHON) experiments/compass-2024/verify.py
 	$(PYTHON) experiments/compass-2024/batch-2/verify.py
+	$(PYTHON) experiments/infrared-neighbors/verify.py
 
 verify: test
 	@set -eu; tmp=$$(mktemp -d); trap 'rm -r "$$tmp"' EXIT; \

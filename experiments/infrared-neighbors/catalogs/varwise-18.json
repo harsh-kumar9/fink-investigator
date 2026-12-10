@@ -1,0 +1,5 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5000+designation%2Cra%2Cdec%2Cvartype%2Cconfidence%2Cvariability_snr%2Cperiod1%2Cw1_amp%2Cn_obs+FROM+varwiseext+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C340.4107264%2C-12.8800729%2C0.05%29%29%3D1",
+  "sha256_uncompressed": "d43eb316bc679c1380ce008ff78e6477f4bf22f0f434c502ce9aafde8116bad2",
+  "retrieved_utc": "2026-12-10T19:00:23+00:00"
+}
