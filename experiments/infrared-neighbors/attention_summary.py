@@ -11,6 +11,12 @@ from search import pos
 def run():
     result = json.loads((HERE / "results.json").read_text())
     catalog = {k: catalogs(k) for k in SERVICES}
+    result = summarize(result, catalog)
+    result["rotse"] = {k: lookup(rows, ROTSE) for k, rows in catalog.items()}
+    return result
+
+
+def summarize(result, catalog):
     sources = {r["name"]: r for v in result["fields"].values() for r in v["sources"]}
     matches = {}
     for name in result["ranking"]:
@@ -27,7 +33,6 @@ def run():
             for name, v in matches.items()
         ),
         neither_admitted=sum(not any(matches[k].values()) for k in result["admitted"]),
-        rotse={k: lookup(rows, ROTSE) for k, rows in catalog.items()},
         matches=matches,
     )
 

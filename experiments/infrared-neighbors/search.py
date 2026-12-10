@@ -133,9 +133,9 @@ def matched(rows, cat):
         yield r, [q for q in window if separation(*pos(q), xy) <= 2.5]
 
 
-def measure(name, info, anchors):
-    cat = table(name, info["center"], "catalog")
-    obs = table(name, info["center"], "visits")
+def measure(name, info, anchors, root=HERE):
+    cat = table(name, info["center"], "catalog", root=root)
+    obs = table(name, info["center"], "visits", root=root)
     reasons = Counter()
     retained = []
     for r in cat:
@@ -171,12 +171,13 @@ def measure(name, info, anchors):
     )
 
 
-def run():
+def run(pointings=None, root=HERE):
     calibration = calibrate()
     if not calibration["gate"]:
         raise ValueError("Calibration failed")
     anchors = [pos(r) for y in (2024, 2025) for r in ledger(y)]
-    data = {k: measure(k, v, anchors) for k, v in fields().items()}
+    pointings = fields() if pointings is None else pointings
+    data = {k: measure(k, v, anchors, root) for k, v in pointings.items()}
     sources = [r for v in data.values() for r in v["sources"]]
     if len({r["name"] for r in sources}) != len(sources):
         raise ValueError("Duplicate designation across fields")

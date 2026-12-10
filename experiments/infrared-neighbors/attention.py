@@ -16,9 +16,10 @@ SERVICES = {
 ROTSE = (152.3839616, -2.0318335)
 
 
-def catalogs(kind, fetch=False):
+def catalogs(kind, fetch=False, centers=None, root=HERE):
     service, table, cols = SERVICES[kind]
-    centers = [v["center"] for v in fields().values()] + [ROTSE]
+    if centers is None:
+        centers = [v["center"] for v in fields().values()] + [ROTSE]
     data = []
     step = 1 if kind == "varwise" else 5
     for start in range(0, len(centers), step):
@@ -34,7 +35,7 @@ def catalogs(kind, fetch=False):
             + urlencode(dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=sql))
         )
         rows = capture(
-            HERE / "catalogs",
+            root / "catalogs",
             f"{kind}-{start}",
             url,
             set(cols.split(",")),

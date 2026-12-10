@@ -33,9 +33,9 @@ def ledger(year):
     )["objects"]
 
 
-def fields():
+def fields(year=2024, exclude=()):
     selected = {}
-    for r in ledger(2024):
+    for r in ledger(year):
         ra, dec = r["ra"], r["dec"]
         a, d, g = map(math.radians, [ra - 192.85948, dec, 27.12825])
         b = math.degrees(
@@ -44,6 +44,8 @@ def fields():
             )
         )
         if abs(b) < 13 or r["id"] == "ZTF24aaktwky":
+            continue
+        if any(separation(ra, dec, xy) < 320 for xy in exclude):
             continue
         month = r["date"][:7]
         if sum(v["month"] == month for v in selected.values()) >= 2 or any(
@@ -72,9 +74,9 @@ def query(center, kind):
     return "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?" + urlencode(params)
 
 
-def table(name, center, kind, fetch=False):
+def table(name, center, kind, fetch=False, root=HERE):
     url = query(center, kind)
-    folder = HERE / "sources" / name
+    folder = root / "sources" / name
     path = folder / (kind + ".tbl.gz")
     receipt = folder / (kind + ".json")
     new = fetch and not receipt.exists()

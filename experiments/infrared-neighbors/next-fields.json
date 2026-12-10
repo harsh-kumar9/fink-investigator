@@ -1,0 +1,178 @@
+{
+  "ZTF18aaabfxe": {
+    "center": [
+      105.9654743,
+      38.0530219
+    ],
+    "month": "2025-01",
+    "galactic_latitude": 18.60466
+  },
+  "ZTF17aadesnh": {
+    "center": [
+      120.7662079,
+      25.2741179
+    ],
+    "month": "2025-01",
+    "galactic_latitude": 26.23992
+  },
+  "ZTF21aaiqafw": {
+    "center": [
+      154.1006637,
+      14.6288329
+    ],
+    "month": "2025-02",
+    "galactic_latitude": 51.875
+  },
+  "ZTF18aciberz": {
+    "center": [
+      137.8639889,
+      8.6946597
+    ],
+    "month": "2025-02",
+    "galactic_latitude": 35.00144
+  },
+  "ZTF18acyfauf": {
+    "center": [
+      223.8235312,
+      -13.4706271
+    ],
+    "month": "2025-03",
+    "galactic_latitude": 39.48984
+  },
+  "ZTF18aazwnmq": {
+    "center": [
+      255.850431,
+      9.0564617
+    ],
+    "month": "2025-03",
+    "galactic_latitude": 28.09327
+  },
+  "ZTF18acrdian": {
+    "center": [
+      124.4286223,
+      -5.4299319
+    ],
+    "month": "2025-04",
+    "galactic_latitude": 16.41327
+  },
+  "ZTF18adoeywv": {
+    "center": [
+      137.6515712,
+      35.7217192
+    ],
+    "month": "2025-04",
+    "galactic_latitude": 42.72744
+  },
+  "ZTF25aapbgxu": {
+    "center": [
+      216.5896991,
+      -17.321778
+    ],
+    "month": "2025-05",
+    "galactic_latitude": 39.94307
+  },
+  "ZTF25aaogghv": {
+    "center": [
+      237.1804949,
+      -4.2978911
+    ],
+    "month": "2025-05",
+    "galactic_latitude": 36.92486
+  },
+  "ZTF18aakheeq": {
+    "center": [
+      282.0922312,
+      51.204963
+    ],
+    "month": "2025-06",
+    "galactic_latitude": 21.27576
+  },
+  "ZTF20aazppyc": {
+    "center": [
+      247.7907456,
+      40.9963135
+    ],
+    "month": "2025-06",
+    "galactic_latitude": 43.24133
+  },
+  "ZTF18aayqxkx": {
+    "center": [
+      206.6840973,
+      29.8751848
+    ],
+    "month": "2025-07",
+    "galactic_latitude": 77.55293
+  },
+  "ZTF18abpbhad": {
+    "center": [
+      271.4395184,
+      10.3590187
+    ],
+    "month": "2025-07",
+    "galactic_latitude": 14.79357
+  },
+  "ZTF18abdkpgs": {
+    "center": [
+      288.6813589,
+      60.8705066
+    ],
+    "month": "2025-08",
+    "galactic_latitude": 20.75461
+  },
+  "ZTF18aagstwh": {
+    "center": [
+      239.6774093,
+      51.26364
+    ],
+    "month": "2025-08",
+    "galactic_latitude": 47.45778
+  },
+  "ZTF25abpjweh": {
+    "center": [
+      294.0669929,
+      -20.6768229
+    ],
+    "month": "2025-09",
+    "galactic_latitude": -18.83505
+  },
+  "ZTF18adnewig": {
+    "center": [
+      43.7106695,
+      33.9691468
+    ],
+    "month": "2025-09",
+    "galactic_latitude": -22.26447
+  },
+  "ZTF18acbxqmb": {
+    "center": [
+      356.5156353,
+      -8.6064186
+    ],
+    "month": "2025-10",
+    "galactic_latitude": -65.87325
+  },
+  "ZTF18aajrusl": {
+    "center": [
+      263.9011488,
+      50.4111452
+    ],
+    "month": "2025-10",
+    "galactic_latitude": 32.38864
+  },
+  "ZTF18abaqmhh": {
+    "center": [
+      302.773414,
+      62.8735528
+    ],
+    "month": "2025-12",
+    "galactic_latitude": 15.52207
+  },
+  "ZTF18acwyafi": {
+    "center": [
+      154.4750889,
+      24.7088026
+    ],
+    "month": "2025-12",
+    "galactic_latitude": 55.52372
+  }
+}

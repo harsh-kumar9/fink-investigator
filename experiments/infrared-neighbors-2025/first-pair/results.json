@@ -1,0 +1,746 @@
+{
+  "summary": {
+    "fields": 2,
+    "catalog": 189,
+    "observations": 28023,
+    "retained": 22,
+    "sufficient": 21,
+    "eligible": 21,
+    "selected": 0,
+    "passed": 0
+  },
+  "calibration": {
+    "counts": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0
+    },
+    "gate": true,
+    "cases": {
+      "J054854.20+265147.6": {
+        "expected": true,
+        "visits": 21,
+        "passed": true,
+        "bright": {
+          "mjd": 59844.054634355,
+          "n": 10,
+          "select": 12.439,
+          "check": 12.44,
+          "all": 12.439499999999999
+        },
+        "faint": {
+          "mjd": 58903.287846325,
+          "n": 11,
+          "select": 12.9375,
+          "check": 12.951,
+          "all": 12.943
+        },
+        "selection_mag": 0.49849999999999994,
+        "reserved_mag": 0.511000000000001
+      },
+      "J054852.71+265123.2": {
+        "expected": false,
+        "visits": 21,
+        "passed": false,
+        "bright": {
+          "mjd": 56924.1484673,
+          "n": 11,
+          "select": 13.0135,
+          "check": 13.068,
+          "all": 13.03
+        },
+        "faint": {
+          "mjd": 59844.054634355,
+          "n": 10,
+          "select": 13.136,
+          "check": 13.066,
+          "all": 13.078
+        },
+        "selection_mag": 0.12249999999999872,
+        "reserved_mag": -0.0019999999999988916
+      },
+      "J054856.62+265119.5": {
+        "expected": false,
+        "visits": 21,
+        "passed": false,
+        "bright": {
+          "mjd": 58017.24182616,
+          "n": 11,
+          "select": 13.174,
+          "check": 13.228,
+          "all": 13.204
+        },
+        "faint": {
+          "mjd": 59476.86818669,
+          "n": 10,
+          "select": 13.331,
+          "check": 13.248,
+          "all": 13.283000000000001
+        },
+        "selection_mag": 0.15700000000000003,
+        "reserved_mag": 0.019999999999999574
+      }
+    }
+  },
+  "admitted": [],
+  "ranking": [
+    "J070354.73+380120.3",
+    "J080303.08+251442.2",
+    "J070345.66+380326.3",
+    "J080304.20+251650.2",
+    "J080259.10+251652.7",
+    "J070352.28+380158.5",
+    "J080312.19+251717.1",
+    "J070355.27+380336.7",
+    "J070354.54+380522.3",
+    "J080310.20+251553.5",
+    "J070354.00+380220.7",
+    "J070344.85+380114.0",
+    "J080255.50+251626.6",
+    "J080308.16+251520.8",
+    "J070357.21+380122.0",
+    "J070352.12+380046.7",
+    "J070346.84+380313.6",
+    "J070351.97+380249.0",
+    "J080302.50+251748.7",
+    "J070345.05+380201.9",
+    "J070350.84+380425.8"
+  ],
+  "fields": {
+    "ZTF18aaabfxe": {
+      "center": [
+        105.9654743,
+        38.0530219
+      ],
+      "month": "2025-01",
+      "galactic_latitude": 18.60466,
+      "catalog": 108,
+      "observations": 17047,
+      "excluded": {
+        "outside annulus": 17,
+        "catalog brightness or S/N": 70,
+        "extended, blended or flagged": 8
+      },
+      "sources": [
+        {
+          "name": "J070351.97+380249.0",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9665555,
+          "dec": 38.0469473,
+          "w1": 12.875,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 290,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 58031.51144767,
+            "n": 11,
+            "select": 12.847,
+            "check": 12.894,
+            "all": 12.8885
+          },
+          "faint": {
+            "mjd": 59126.96750075,
+            "n": 11,
+            "select": 12.906500000000001,
+            "check": 12.888,
+            "all": 12.904
+          },
+          "selection_mag": 0.05950000000000166,
+          "reserved_mag": -0.006000000000000227
+        },
+        {
+          "name": "J070355.27+380336.7",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9803269,
+          "dec": 38.0601953,
+          "w1": 14.788,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 273,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 58188.87888835,
+            "n": 10,
+            "select": 14.702,
+            "check": 14.773,
+            "all": 14.738
+          },
+          "faint": {
+            "mjd": 59126.90217647,
+            "n": 7,
+            "select": 14.842500000000001,
+            "check": 14.798,
+            "all": 14.818
+          },
+          "selection_mag": 0.14050000000000118,
+          "reserved_mag": 0.025000000000000355
+        },
+        {
+          "name": "J070354.00+380220.7",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9750088,
+          "dec": 38.0391063,
+          "w1": 13.86,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 282,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 57303.08963575,
+            "n": 11,
+            "select": 13.8035,
+            "check": 13.8805,
+            "all": 13.848
+          },
+          "faint": {
+            "mjd": 58188.84616228,
+            "n": 11,
+            "select": 13.902,
+            "check": 13.86,
+            "all": 13.883
+          },
+          "selection_mag": 0.09849999999999959,
+          "reserved_mag": -0.020500000000000185
+        },
+        {
+          "name": "J070346.84+380313.6",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9452031,
+          "dec": 38.0537859,
+          "w1": 12.992,
+          "flag": "11nn",
+          "already_flagged": false,
+          "matches": 283,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 56746.66967985,
+            "n": 11,
+            "select": 12.9505,
+            "check": 12.981,
+            "all": 12.953
+          },
+          "faint": {
+            "mjd": 59126.96750075,
+            "n": 11,
+            "select": 13.024000000000001,
+            "check": 12.97,
+            "all": 13.019
+          },
+          "selection_mag": 0.07350000000000101,
+          "reserved_mag": -0.010999999999999233
+        },
+        {
+          "name": "J070352.28+380158.5",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9678652,
+          "dec": 38.0329228,
+          "w1": 14.386,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 283,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 56938.28601766,
+            "n": 11,
+            "select": 14.289750000000002,
+            "check": 14.302,
+            "all": 14.302
+          },
+          "faint": {
+            "mjd": 59494.08680793,
+            "n": 11,
+            "select": 14.439,
+            "check": 14.383,
+            "all": 14.422
+          },
+          "selection_mag": 0.14924999999999855,
+          "reserved_mag": 0.08099999999999952
+        },
+        {
+          "name": "J070345.66+380326.3",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9402691,
+          "dec": 38.0573277,
+          "w1": 14.343,
+          "flag": "001n",
+          "already_flagged": false,
+          "matches": 280,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 56938.253164480004,
+            "n": 10,
+            "select": 14.228,
+            "check": 14.318,
+            "all": 14.3135
+          },
+          "faint": {
+            "mjd": 57828.652087315,
+            "n": 7,
+            "select": 14.4065,
+            "check": 14.392,
+            "all": 14.392
+          },
+          "selection_mag": 0.17849999999999966,
+          "reserved_mag": 0.07399999999999984
+        },
+        {
+          "name": "J070350.84+380425.8",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9618343,
+          "dec": 38.0738389,
+          "w1": 9.857,
+          "flag": "110n",
+          "already_flagged": false,
+          "matches": 274,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 58188.84616228,
+            "n": 11,
+            "select": 9.8415,
+            "check": 9.847,
+            "all": 9.847
+          },
+          "faint": {
+            "mjd": 56938.28601766,
+            "n": 11,
+            "select": 9.8655,
+            "check": 9.851,
+            "all": 9.861
+          },
+          "selection_mag": 0.02400000000000091,
+          "reserved_mag": 0.004000000000001336
+        },
+        {
+          "name": "J070345.05+380201.9",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9377238,
+          "dec": 38.0338663,
+          "w1": 10.106,
+          "flag": "000n",
+          "already_flagged": false,
+          "matches": 287,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 56746.66967985,
+            "n": 11,
+            "select": 10.093,
+            "check": 10.094,
+            "all": 10.094
+          },
+          "faint": {
+            "mjd": 56938.253164480004,
+            "n": 10,
+            "select": 10.12,
+            "check": 10.114,
+            "all": 10.115
+          },
+          "selection_mag": 0.026999999999999247,
+          "reserved_mag": 0.02000000000000135
+        },
+        {
+          "name": "J070354.73+380120.3",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9780506,
+          "dec": 38.022332,
+          "w1": 14.952,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 279,
+          "visits": 16,
+          "passed": false,
+          "bright": {
+            "mjd": 59494.08680793,
+            "n": 7,
+            "select": 14.764,
+            "check": 14.982,
+            "all": 14.922
+          },
+          "faint": {
+            "mjd": 57303.122425295005,
+            "n": 8,
+            "select": 14.963,
+            "check": 14.965499999999999,
+            "all": 14.965499999999999
+          },
+          "selection_mag": 0.19899999999999984,
+          "reserved_mag": -0.016500000000000625
+        },
+        {
+          "name": "J070357.21+380122.0",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9883787,
+          "dec": 38.0227924,
+          "w1": 13.772,
+          "flag": "11nn",
+          "already_flagged": false,
+          "matches": 285,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 56938.28601766,
+            "n": 11,
+            "select": 13.714500000000001,
+            "check": 13.749,
+            "all": 13.727
+          },
+          "faint": {
+            "mjd": 60225.19504553,
+            "n": 15,
+            "select": 13.7975,
+            "check": 13.737,
+            "all": 13.756
+          },
+          "selection_mag": 0.08299999999999841,
+          "reserved_mag": -0.012000000000000455
+        },
+        {
+          "name": "J070354.54+380522.3",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9772509,
+          "dec": 38.0895289,
+          "w1": 13.927,
+          "flag": "11nn",
+          "already_flagged": false,
+          "matches": 274,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 59284.25716679,
+            "n": 11,
+            "select": 13.8565,
+            "check": 13.906,
+            "all": 13.897
+          },
+          "faint": {
+            "mjd": 59494.08680793,
+            "n": 11,
+            "select": 13.9955,
+            "check": 13.951,
+            "all": 13.992
+          },
+          "selection_mag": 0.13899999999999935,
+          "reserved_mag": 0.04499999999999993
+        },
+        {
+          "name": "J070344.85+380114.0",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9369119,
+          "dec": 38.0205649,
+          "w1": 13.294,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 286,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 57302.991267125006,
+            "n": 12,
+            "select": 13.25975,
+            "check": 13.32475,
+            "all": 13.285
+          },
+          "faint": {
+            "mjd": 59494.0214836,
+            "n": 11,
+            "select": 13.3575,
+            "check": 13.328,
+            "all": 13.346
+          },
+          "selection_mag": 0.09774999999999956,
+          "reserved_mag": 0.003249999999999531
+        },
+        {
+          "name": "J070352.12+380046.7",
+          "field": "ZTF18aaabfxe",
+          "ra": 105.9671708,
+          "dec": 38.0129833,
+          "w1": 12.626,
+          "flag": "43nn",
+          "already_flagged": false,
+          "matches": 288,
+          "visits": 21,
+          "passed": false,
+          "bright": {
+            "mjd": 57303.08963575,
+            "n": 11,
+            "select": 12.56025,
+            "check": 12.567,
+            "all": 12.564499999999999
+          },
+          "faint": {
+            "mjd": 59858.2007859675,
+            "n": 12,
+            "select": 12.642,
+            "check": 12.629249999999999,
+            "all": 12.629249999999999
+          },
+          "selection_mag": 0.08174999999999955,
+          "reserved_mag": 0.062249999999998806
+        }
+      ]
+    },
+    "ZTF17aadesnh": {
+      "center": [
+        120.7662079,
+        25.2741179
+      ],
+      "month": "2025-01",
+      "galactic_latitude": 26.23992,
+      "catalog": 81,
+      "observations": 10976,
+      "excluded": {
+        "outside annulus": 24,
+        "catalog brightness or S/N": 47,
+        "extended, blended or flagged": 1
+      },
+      "sources": [
+        {
+          "name": "J080304.20+251650.2",
+          "field": "ZTF17aadesnh",
+          "ra": 120.7675317,
+          "dec": 25.2806186,
+          "w1": 14.726,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 260,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 57841.61586096,
+            "n": 9,
+            "select": 14.63,
+            "check": 14.702,
+            "all": 14.663
+          },
+          "faint": {
+            "mjd": 57680.59340299,
+            "n": 7,
+            "select": 14.792,
+            "check": 14.702,
+            "all": 14.708
+          },
+          "selection_mag": 0.16199999999999903,
+          "reserved_mag": 0.0
+        },
+        {
+          "name": "J080259.10+251652.7",
+          "field": "ZTF17aadesnh",
+          "ra": 120.7462686,
+          "dec": 25.281317,
+          "w1": 14.23,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 261,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 56954.56315792,
+            "n": 10,
+            "select": 14.212,
+            "check": 14.324,
+            "all": 14.297
+          },
+          "faint": {
+            "mjd": 59300.564766409996,
+            "n": 10,
+            "select": 14.363,
+            "check": 14.281,
+            "all": 14.322
+          },
+          "selection_mag": 0.1509999999999998,
+          "reserved_mag": -0.04299999999999926
+        },
+        {
+          "name": "J080302.50+251748.7",
+          "field": "ZTF17aadesnh",
+          "ra": 120.7604469,
+          "dec": 25.2968699,
+          "w1": 11.914,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 263,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 60396.004027065006,
+            "n": 12,
+            "select": 11.896,
+            "check": 11.926,
+            "all": 11.900500000000001
+          },
+          "faint": {
+            "mjd": 59300.564766409996,
+            "n": 10,
+            "select": 11.935,
+            "check": 11.912,
+            "all": 11.9145
+          },
+          "selection_mag": 0.0389999999999997,
+          "reserved_mag": -0.013999999999999346
+        },
+        {
+          "name": "J080308.16+251520.8",
+          "field": "ZTF17aadesnh",
+          "ra": 120.78402,
+          "dec": 25.2557928,
+          "w1": 13.467,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 264,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 59300.564766409996,
+            "n": 10,
+            "select": 13.429,
+            "check": 13.458,
+            "all": 13.4435
+          },
+          "faint": {
+            "mjd": 59507.452255315,
+            "n": 10,
+            "select": 13.513,
+            "check": 13.511,
+            "all": 13.512
+          },
+          "selection_mag": 0.08399999999999963,
+          "reserved_mag": 0.05299999999999905
+        },
+        {
+          "name": "J080310.20+251553.5",
+          "field": "ZTF17aadesnh",
+          "ra": 120.7925278,
+          "dec": 25.2648736,
+          "w1": 14.104,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 262,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 57841.61586096,
+            "n": 11,
+            "select": 14.064499999999999,
+            "check": 14.091,
+            "all": 14.087
+          },
+          "faint": {
+            "mjd": 59874.53245063,
+            "n": 11,
+            "select": 14.189499999999999,
+            "check": 14.112,
+            "all": 14.145
+          },
+          "selection_mag": 0.125,
+          "reserved_mag": 0.021000000000000796
+        },
+        {
+          "name": "J080310.68+251602.7",
+          "field": "ZTF17aadesnh",
+          "ra": 120.794524,
+          "dec": 25.2674298,
+          "w1": 14.91,
+          "flag": "01nn",
+          "already_flagged": false,
+          "matches": 222,
+          "visits": 9,
+          "passed": false
+        },
+        {
+          "name": "J080303.08+251442.2",
+          "field": "ZTF17aadesnh",
+          "ra": 120.7628461,
+          "dec": 25.2450627,
+          "w1": 14.966,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 258,
+          "visits": 15,
+          "passed": false,
+          "bright": {
+            "mjd": 58047.683308545005,
+            "n": 8,
+            "select": 14.7905,
+            "check": 14.879,
+            "all": 14.826
+          },
+          "faint": {
+            "mjd": 60028.78502168,
+            "n": 6,
+            "select": 14.987,
+            "check": 14.933,
+            "all": 14.943999999999999
+          },
+          "selection_mag": 0.19650000000000034,
+          "reserved_mag": 0.05400000000000027
+        },
+        {
+          "name": "J080255.50+251626.6",
+          "field": "ZTF17aadesnh",
+          "ra": 120.7312759,
+          "dec": 25.2740824,
+          "w1": 13.703,
+          "flag": "00nn",
+          "already_flagged": false,
+          "matches": 262,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 57122.07239639,
+            "n": 10,
+            "select": 13.657,
+            "check": 13.693,
+            "all": 13.6775
+          },
+          "faint": {
+            "mjd": 58047.683308520005,
+            "n": 11,
+            "select": 13.752500000000001,
+            "check": 13.701,
+            "all": 13.732
+          },
+          "selection_mag": 0.09550000000000125,
+          "reserved_mag": 0.008000000000000895
+        },
+        {
+          "name": "J080312.19+251717.1",
+          "field": "ZTF17aadesnh",
+          "ra": 120.8007965,
+          "dec": 25.2880963,
+          "w1": 13.828,
+          "flag": "11nn",
+          "already_flagged": false,
+          "matches": 264,
+          "visits": 20,
+          "passed": false,
+          "bright": {
+            "mjd": 57841.64861880751,
+            "n": 10,
+            "select": 13.738,
+            "check": 13.847999999999999,
+            "all": 13.846499999999999
+          },
+          "faint": {
+            "mjd": 58933.47083896,
+            "n": 10,
+            "select": 13.88,
+            "check": 13.848500000000001,
+            "all": 13.8725
+          },
+          "selection_mag": 0.14200000000000124,
+          "reserved_mag": 0.0005000000000023874
+        }
+      ]
+    }
+  }
+}

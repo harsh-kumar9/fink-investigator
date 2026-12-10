@@ -13,6 +13,15 @@ from compass import check_replay
 
 def verify():
     subprocess.run([sys.executable, HERE / "test_search.py"], check=True, cwd=HERE)
+    pair = HERE.parent / "infrared-neighbors-2025/first-pair"
+    for name in ("plan", "results", "attention"):
+        if not (pair / (name + ".json")).is_file():
+            raise ValueError(f"Missing {name} for the follow-up fields")
+    subprocess.run(
+        [sys.executable, HERE / "sweep.py", "--run", pair, "--limit", "2"],
+        check=True,
+        cwd=HERE,
+    )
     previous = subprocess.check_output(
         [sys.executable, HERE / "priors/history.py"], cwd=HERE
     )
@@ -24,7 +33,7 @@ def verify():
     with TemporaryDirectory() as folder:
         scripts = {
             "search": "results",
-            "census": "attention",
+            "attention_summary": "attention",
             "binary": "binary",
             "geometry/check": "geometry/results",
             "optical": "optical",

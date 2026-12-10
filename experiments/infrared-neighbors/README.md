@@ -52,6 +52,10 @@ The green centroid shifted about 0.10″ away from a faint Pan-STARRS entry 1.60
 
 One excluded anchor illustrates how a survey can pick half an orbit. VarWISE reports a first period of 3.490375 days for J081641.10+102031.9 and a second of 6.980600 days. We used the [TESS clock of 6.9809902 days](../compass-2024/batch-2/variables/README.md) without changing the period or phase. In W1, the light dipped by 0.383 and 0.325 mag relative to the off-eclipse median. W2 gave 0.322 and 0.339 mag. The two infrared minima are much closer in depth than in TESS, which makes the shorter photometric period plausible. Only three W1 primary orbits and two secondary orbits contribute within 0.02 cycles of center. The infrared measurements alone give weak evidence for which eclipse is deeper. [VarWISE row, scan magnitudes and time and width checks](binary.json)
 
+## Replication on fresh fields
+
+Two additional fields contributed 21 eligible sources. None passed the first cut. Across the 21 fields, 192 of 219 eligible neighbors had no nearby SIMBAD or VarWISE Extended entry. None of these 192 passed both tests. [Replication results, remaining fields and reusable commands](../infrared-neighbors-2025/README.md)
+
 ## Replay offline
 
 Run from the repository root with Python 3.10 or later. The search and verification use the standard library. Regenerating the plot with `python3 experiments/infrared-neighbors/figure.py` requires Matplotlib. The initial rule and archive reader are frozen in [4e177da](https://github.com/harsh-kumar9/fink-investigator/commit/4e177da3bd10c6437ccaf5b348c2a077c929605e).

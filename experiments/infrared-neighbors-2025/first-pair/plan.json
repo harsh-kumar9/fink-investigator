@@ -1,0 +1,18 @@
+{
+  "ZTF18aaabfxe": {
+    "center": [
+      105.9654743,
+      38.0530219
+    ],
+    "month": "2025-01",
+    "galactic_latitude": 18.60466
+  },
+  "ZTF17aadesnh": {
+    "center": [
+      120.7662079,
+      25.2741179
+    ],
+    "month": "2025-01",
+    "galactic_latitude": 26.23992
+  }
+}

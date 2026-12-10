@@ -2,6 +2,12 @@
 
 import unittest
 from search import score, visits
+from archive import fields, separation, HERE
+from sweep import fresh, sweep
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from itertools import combinations
 
 
 def row(t, scan, mag, **kw):
@@ -52,6 +58,26 @@ class ScanTests(unittest.TestCase):
         data[1]["check"] = 12.2
         self.assertTrue(score(data)["passed"])
         self.assertFalse(score(data[:-1])["passed"])
+
+
+class SweepTests(unittest.TestCase):
+    def test_disjoint_fields_and_reproducible_order(self):
+        planned = json.loads((HERE / "next-fields.json").read_text())
+        self.assertEqual(list(fresh().items()), list(planned.items()))
+        centers = [
+            v["center"] for v in list(fields().values()) + list(planned.values())
+        ]
+        self.assertTrue(
+            all(separation(*a, b) >= 320 for a, b in combinations(centers, 2))
+        )
+
+    def test_different_pointings_cannot_reuse_receipts(self):
+        with TemporaryDirectory() as folder:
+            p = Path(folder) / "plan.json"
+            p.write_text("{}")
+            with self.assertRaisesRegex(ValueError, "selection changed"):
+                sweep(Path(folder), fresh())
+            self.assertEqual(p.read_text(), "{}")
 
 
 if __name__ == "__main__":
