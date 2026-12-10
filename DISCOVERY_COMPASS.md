@@ -18,7 +18,7 @@ The first three rows have label-blind routing rules. The fourth has a separate c
 
 ## Search around an alert
 
-Use the pointing as a field center and hide the alert. Sample a second survey by sky position, record all exclusions, and choose the comparison dates on one group of scans. Measure those dates on another group before consulting the object names. Then check whether the signal survives a change in observing season, a tighter match and a second instrument. In [19 NEOWISE fields](experiments/infrared-neighbors/README.md), nine sources without a nearby SIMBAD or VarWISE entry passed the first threshold and none passed the second. The one overall recovery appeared only in the newer variability catalog of those two. Archive coverage and catalog age matter when evaluating novelty.
+Use the pointing as a field center and hide the alert. Sample a second survey by sky position, record all exclusions, and choose the comparison dates on one group of scans. Measure those dates on another group before consulting the object names. Then check whether the signal survives a change in observing season, a tighter match and a second instrument. In [19 NEOWISE fields](experiments/infrared-neighbors/README.md), nine sources without a nearby SIMBAD or VarWISE entry passed the first threshold and none passed the second. The one overall recovery appeared only in the newer variability catalog of those two. Archive coverage and catalog age matter when evaluating novelty. For a fading source, repeat the comparison with colors measured on the same nights or scans. Count which dates disappear at a stricter signal threshold. [Four-band example and limits](experiments/infrared-neighbors/README.md#opposite-changes-in-color)
 
 ## Resume the 2025 and 2024 queues
 
