@@ -1,0 +1,210 @@
+{
+  "ZTF18aaaxsnp": {
+    "route": "recurrent",
+    "cone_series": 4,
+    "chosen_series": {
+      "1": {
+        "oid": "516105400002881",
+        "ra": "124.1712994",
+        "dec": "10.3421855",
+        "field": "516",
+        "ccdid": "5",
+        "qid": "4",
+        "fid": "1",
+        "nobs": "450",
+        "separation_arcsec": 0.322303
+      },
+      "2": {
+        "oid": "516205400014324",
+        "ra": "124.1712853",
+        "dec": "10.3421972",
+        "field": "516",
+        "ccdid": "5",
+        "qid": "4",
+        "fid": "2",
+        "nobs": "1137",
+        "separation_arcsec": 0.266454
+      }
+    },
+    "bands": {
+      "g": {
+        "before_or_at_anchor_dates": 214,
+        "later_dates": 54,
+        "last_quality_date": "2025-10-20",
+        "off_alert": {
+          "dates": 138,
+          "median_mag": 15.214156599999999
+        },
+        "early": {
+          "dates": 2,
+          "median_mag": 15.1840243
+        },
+        "late": {
+          "dates": 3,
+          "median_mag": 15.2525034
+        },
+        "outside": {
+          "dates": 209,
+          "median_mag": 15.2037163
+        },
+        "outside_minus_early_mag": 0.0197,
+        "outside_minus_late_mag": -0.0488
+      },
+      "r": {
+        "before_or_at_anchor_dates": 250,
+        "later_dates": 68,
+        "last_quality_date": "2025-10-20",
+        "off_alert": {
+          "dates": 196,
+          "median_mag": 14.786182400000001
+        },
+        "early": {
+          "dates": 2,
+          "median_mag": 14.77970985
+        },
+        "late": {
+          "dates": 3,
+          "median_mag": 14.8466063
+        },
+        "outside": {
+          "dates": 245,
+          "median_mag": 14.7697811
+        },
+        "outside_minus_early_mag": -0.0099,
+        "outside_minus_late_mag": -0.0768
+      }
+    }
+  },
+  "ZTF24aaktwky": {
+    "route": "onset",
+    "cone_series": 2,
+    "chosen_series": {
+      "2": {
+        "oid": "417209300010084",
+        "ra": "152.3839540",
+        "dec": "-2.0317816",
+        "field": "417",
+        "ccdid": "9",
+        "qid": "3",
+        "fid": "2",
+        "nobs": "154",
+        "separation_arcsec": 0.18883
+      },
+      "1": {
+        "oid": "417109300009760",
+        "ra": "152.3839850",
+        "dec": "-2.0317847",
+        "field": "417",
+        "ccdid": "9",
+        "qid": "3",
+        "fid": "1",
+        "nobs": "212",
+        "separation_arcsec": 0.19481
+      }
+    },
+    "bands": {
+      "g": {
+        "before_or_at_anchor_dates": 82,
+        "later_dates": 20,
+        "last_quality_date": "2025-05-03",
+        "off_alert": {
+          "dates": 80,
+          "median_mag": 20.447844500000002
+        },
+        "baseline": {
+          "dates": 9,
+          "median_mag": 20.495121
+        },
+        "event": {
+          "dates": 2,
+          "median_mag": 15.0764589
+        },
+        "baseline_minus_event_mag": null
+      },
+      "r": {
+        "before_or_at_anchor_dates": 12,
+        "later_dates": 7,
+        "last_quality_date": "2025-05-21",
+        "off_alert": {
+          "dates": 10,
+          "median_mag": 20.258071899999997
+        },
+        "baseline": {
+          "dates": 0,
+          "median_mag": null
+        },
+        "event": {
+          "dates": 2,
+          "median_mag": 16.982893
+        },
+        "baseline_minus_event_mag": null
+      }
+    }
+  },
+  "ZTF18abckrpd": {
+    "route": "fading",
+    "cone_series": 4,
+    "chosen_series": {
+      "2": {
+        "oid": "806206300045016",
+        "ra": "7.0226599",
+        "dec": "60.6721126",
+        "field": "806",
+        "ccdid": "6",
+        "qid": "3",
+        "fid": "2",
+        "nobs": "1028",
+        "separation_arcsec": 0.220545
+      },
+      "1": {
+        "oid": "806106300032786",
+        "ra": "7.0226173",
+        "dec": "60.6721262",
+        "field": "806",
+        "ccdid": "6",
+        "qid": "3",
+        "fid": "1",
+        "nobs": "431",
+        "separation_arcsec": 0.307846
+      }
+    },
+    "bands": {
+      "g": {
+        "before_or_at_anchor_dates": 296,
+        "later_dates": 60,
+        "last_quality_date": "2025-10-20",
+        "off_alert": {
+          "dates": 242,
+          "median_mag": 19.6778345
+        },
+        "positive": {
+          "dates": 47,
+          "median_mag": 18.7949753
+        },
+        "negative": {
+          "dates": 7,
+          "median_mag": 21.0442352
+        },
+        "negative_minus_positive_mag": 2.2493
+      },
+      "r": {
+        "before_or_at_anchor_dates": 479,
+        "later_dates": 91,
+        "last_quality_date": "2025-10-20",
+        "off_alert": {
+          "dates": 351,
+          "median_mag": 19.4517078
+        },
+        "positive": {
+          "dates": 64,
+          "median_mag": 18.208992000000002
+        },
+        "negative": {
+          "dates": 64,
+          "median_mag": 20.0827084
+        },
+        "negative_minus_positive_mag": 1.8737
+      }
+    }
+  }
+}

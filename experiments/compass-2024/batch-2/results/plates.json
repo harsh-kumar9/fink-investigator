@@ -1,0 +1,807 @@
+{
+  "ZTF18aaaxsnp": {
+    "apass": [
+      {
+        "separation": 0.3478285270419281,
+        "source": "APASS_J081641.1+102032",
+        "n": "54",
+        "analysis": {
+          "all_rows": 3064,
+          "before_1990": 3064,
+          "detections": 54,
+          "limits": 3010,
+          "limits_at_least_16": 1,
+          "usable": [
+            {
+              "jd": 2422345.777981,
+              "plate": "mc16615",
+              "separation": 0.7531572816204573,
+              "magnitude": 15.558519,
+              "flags": 524288,
+              "limit": 16.441135
+            },
+            {
+              "jd": 2428165.770703,
+              "plate": "rh6964",
+              "separation": 0.958442890773745,
+              "magnitude": 15.763121,
+              "flags": 524288,
+              "limit": 16.30755
+            },
+            {
+              "jd": 2428222.626305,
+              "plate": "rh7064",
+              "separation": 2.184174341195012,
+              "magnitude": 15.877783,
+              "flags": 524288,
+              "limit": 16.595882
+            },
+            {
+              "jd": 2428602.385441,
+              "plate": "mf22921",
+              "separation": 0.963834197287723,
+              "magnitude": 15.655227,
+              "flags": 540672,
+              "limit": 16.874949
+            },
+            {
+              "jd": 2428631.293457,
+              "plate": "mf23011",
+              "separation": 1.2538319006483067,
+              "magnitude": 15.445818,
+              "flags": 540672,
+              "limit": 16.689922
+            },
+            {
+              "jd": 2428906.396379,
+              "plate": "a19903",
+              "separation": 0.22927856203606417,
+              "magnitude": 15.507685,
+              "flags": 524288,
+              "limit": 17.261568
+            },
+            {
+              "jd": 2428925.287602,
+              "plate": "a19920",
+              "separation": 0.25916238466701835,
+              "magnitude": 15.659082,
+              "flags": 524288,
+              "limit": 17.028522
+            },
+            {
+              "jd": 2429313.292059,
+              "plate": "a20661",
+              "separation": 1.570831222193081,
+              "magnitude": 15.57941,
+              "flags": 524288,
+              "limit": 16.509052
+            },
+            {
+              "jd": 2429606.77523,
+              "plate": "ir3385",
+              "separation": 0.8119564313562403,
+              "magnitude": 15.794882,
+              "flags": 524288,
+              "limit": 16.828793
+            },
+            {
+              "jd": 2429645.712021,
+              "plate": "rh9472",
+              "separation": 1.0376685668095909,
+              "magnitude": 15.517189,
+              "flags": 524288,
+              "limit": 16.138681
+            },
+            {
+              "jd": 2430054.31253,
+              "plate": "a22395",
+              "separation": 0.46744683931543973,
+              "magnitude": 15.549014,
+              "flags": 524288,
+              "limit": 17.177845
+            },
+            {
+              "jd": 2431522.583652,
+              "plate": "ir7576",
+              "separation": 1.3023772539828207,
+              "magnitude": 15.513792,
+              "flags": 524288,
+              "limit": 17.186874
+            },
+            {
+              "jd": 2434399.347491,
+              "plate": "mf40485",
+              "separation": 1.411710892165174,
+              "magnitude": 15.838829,
+              "flags": 34078720,
+              "limit": 16.617167
+            },
+            {
+              "jd": 2434456.312738,
+              "plate": "mf40569",
+              "separation": 0.9516297224984418,
+              "magnitude": 15.485274,
+              "flags": 524288,
+              "limit": 16.529205
+            }
+          ],
+          "phase_test": {
+            "0": {
+              "primary": [
+                15.57941,
+                15.794882
+              ],
+              "comparison_n": 6,
+              "median_difference": null
+            },
+            "-0.006": {
+              "primary": [
+                15.57941,
+                15.794882
+              ],
+              "comparison_n": 6,
+              "median_difference": null
+            },
+            "0.006": {
+              "primary": [
+                15.57941,
+                15.794882
+              ],
+              "comparison_n": 6,
+              "median_difference": null
+            }
+          }
+        }
+      },
+      {
+        "separation": 56.459385291691596,
+        "source": "N22132336496",
+        "n": "6"
+      },
+      {
+        "separation": 61.05283062031501,
+        "source": "APASS_J081642.1+102131",
+        "n": "8"
+      },
+      {
+        "separation": 63.14102351418643,
+        "source": "N22132336493",
+        "n": "5"
+      }
+    ],
+    "atlas": [
+      {
+        "separation": 0.3378360608336681,
+        "source": "ATLAS2_744378337",
+        "n": "54",
+        "analysis": {
+          "all_rows": 3415,
+          "before_1990": 3415,
+          "detections": 54,
+          "limits": 3361,
+          "limits_at_least_16": 0,
+          "usable": [
+            {
+              "jd": 2422345.777981,
+              "plate": "mc16615",
+              "separation": 0.7722878880205829,
+              "magnitude": 15.064619,
+              "flags": 0,
+              "limit": 16.5054
+            },
+            {
+              "jd": 2428165.770703,
+              "plate": "rh6964",
+              "separation": 1.158511179878826,
+              "magnitude": 15.347564,
+              "flags": 0,
+              "limit": 16.224789
+            },
+            {
+              "jd": 2428222.626305,
+              "plate": "rh7064",
+              "separation": 1.6844610760117835,
+              "magnitude": 15.451095,
+              "flags": 0,
+              "limit": 16.39407
+            },
+            {
+              "jd": 2428602.385441,
+              "plate": "mf22921",
+              "separation": 1.1550344074941672,
+              "magnitude": 15.207041,
+              "flags": 16384,
+              "limit": 16.334833
+            },
+            {
+              "jd": 2428631.293457,
+              "plate": "mf23011",
+              "separation": 0.893501034002238,
+              "magnitude": 15.005532,
+              "flags": 16384,
+              "limit": 16.36711
+            },
+            {
+              "jd": 2428898.743856,
+              "plate": "rh8003",
+              "separation": 0.4392624798927854,
+              "magnitude": 15.233219,
+              "flags": 0,
+              "limit": 15.738775
+            },
+            {
+              "jd": 2428906.396379,
+              "plate": "a19903",
+              "separation": 0.24825100426135602,
+              "magnitude": 15.065754,
+              "flags": 0,
+              "limit": 17.354572
+            },
+            {
+              "jd": 2428925.287602,
+              "plate": "a19920",
+              "separation": 0.39930458494709564,
+              "magnitude": 15.237246,
+              "flags": 0,
+              "limit": 17.084322
+            },
+            {
+              "jd": 2428927.685572,
+              "plate": "rh8065",
+              "separation": 2.06105985498836,
+              "magnitude": 15.04759,
+              "flags": 0,
+              "limit": 15.805504
+            },
+            {
+              "jd": 2429313.292059,
+              "plate": "a20661",
+              "separation": 1.2687936014656662,
+              "magnitude": 15.172778,
+              "flags": 0,
+              "limit": 16.242228
+            },
+            {
+              "jd": 2429606.77523,
+              "plate": "ir3385",
+              "separation": 0.69962925842287,
+              "magnitude": 15.25672,
+              "flags": 0,
+              "limit": 16.607801
+            },
+            {
+              "jd": 2429645.712021,
+              "plate": "rh9472",
+              "separation": 1.0688794336783427,
+              "magnitude": 15.030862,
+              "flags": 0,
+              "limit": 16.049026
+            },
+            {
+              "jd": 2430054.31253,
+              "plate": "a22395",
+              "separation": 0.12948760967057724,
+              "magnitude": 15.163129,
+              "flags": 0,
+              "limit": 17.736864
+            },
+            {
+              "jd": 2431465.762818,
+              "plate": "rh12875",
+              "separation": 2.7056191791177455,
+              "magnitude": 15.120534,
+              "flags": 0,
+              "limit": 15.817916
+            },
+            {
+              "jd": 2431522.583652,
+              "plate": "ir7576",
+              "separation": 1.2583704105710898,
+              "magnitude": 15.100393,
+              "flags": 0,
+              "limit": 17.00545
+            },
+            {
+              "jd": 2434399.347491,
+              "plate": "mf40485",
+              "separation": 1.1405864495294318,
+              "magnitude": 15.334899,
+              "flags": 0,
+              "limit": 16.2743
+            }
+          ],
+          "phase_test": {
+            "0": {
+              "primary": [
+                15.172778,
+                15.25672
+              ],
+              "comparison_n": 7,
+              "median_difference": null
+            },
+            "-0.006": {
+              "primary": [
+                15.172778,
+                15.25672
+              ],
+              "comparison_n": 7,
+              "median_difference": null
+            },
+            "0.006": {
+              "primary": [
+                15.172778,
+                15.25672
+              ],
+              "comparison_n": 7,
+              "median_difference": null
+            }
+          }
+        }
+      },
+      {
+        "separation": 4.739968349886801,
+        "source": "ATLAS2_744378336",
+        "n": ""
+      },
+      {
+        "separation": 35.59698976889877,
+        "source": "ATLAS2_744378335",
+        "n": ""
+      },
+      {
+        "separation": 39.092172326723116,
+        "source": "ATLAS2_744378334",
+        "n": ""
+      },
+      {
+        "separation": 49.797631838380866,
+        "source": "ATLAS2_744247832",
+        "n": ""
+      },
+      {
+        "separation": 56.93033461109621,
+        "source": "ATLAS2_744247833",
+        "n": "11"
+      },
+      {
+        "separation": 61.10424398803149,
+        "source": "ATLAS2_744606809",
+        "n": "9"
+      },
+      {
+        "separation": 63.25094356351315,
+        "source": "ATLAS2_744247159",
+        "n": "6"
+      },
+      {
+        "separation": 64.68501479264891,
+        "source": "ATLAS2_744247834",
+        "n": ""
+      }
+    ]
+  },
+  "ZTF24aaktwky": {
+    "apass": [],
+    "atlas": [
+      {
+        "separation": 38.739915540469134,
+        "source": "ATLAS2_678028301",
+        "n": ""
+      },
+      {
+        "separation": 67.41038530118301,
+        "source": "ATLAS2_678027754",
+        "n": ""
+      }
+    ]
+  },
+  "ZTF18abckrpd": {
+    "apass": [
+      {
+        "separation": 11.539058624674384,
+        "source": "N311211129811",
+        "n": "8"
+      },
+      {
+        "separation": 28.43230265708324,
+        "source": "N311211129681",
+        "n": "19"
+      },
+      {
+        "separation": 30.189305441605065,
+        "source": "APASS_J002807.1+603952",
+        "n": "71"
+      },
+      {
+        "separation": 33.12333334709694,
+        "source": "APASS_J002810.0+604021",
+        "n": "14"
+      },
+      {
+        "separation": 35.42186698541347,
+        "source": "N311211130113",
+        "n": "6"
+      },
+      {
+        "separation": 39.4490527703641,
+        "source": "APASS_J002805.8+604059",
+        "n": "76"
+      },
+      {
+        "separation": 41.22626652471222,
+        "source": "N311211130295",
+        "n": "11"
+      },
+      {
+        "separation": 44.97670219547197,
+        "source": "N311211128900",
+        "n": ""
+      },
+      {
+        "separation": 46.736295077657,
+        "source": "N311211128819",
+        "n": "1"
+      },
+      {
+        "separation": 47.786999912506914,
+        "source": "N311211129586",
+        "n": "2"
+      },
+      {
+        "separation": 50.203567733019916,
+        "source": "APASS_J002801.6+604101",
+        "n": "39"
+      },
+      {
+        "separation": 53.72422476434305,
+        "source": "N311211129332",
+        "n": "2"
+      },
+      {
+        "separation": 53.8023172523221,
+        "source": "N311211128979",
+        "n": "38"
+      },
+      {
+        "separation": 54.54128545636108,
+        "source": "APASS_J002800.0+603943",
+        "n": "1"
+      },
+      {
+        "separation": 57.12185833384095,
+        "source": "N311211129108",
+        "n": "8"
+      },
+      {
+        "separation": 58.76087193109026,
+        "source": "N311211128601",
+        "n": "3"
+      },
+      {
+        "separation": 58.86690069078382,
+        "source": "APASS_J002805.9+604118",
+        "n": "299"
+      },
+      {
+        "separation": 71.71213621479181,
+        "source": "APASS_J002811.2+604117",
+        "n": "13"
+      }
+    ],
+    "atlas": [
+      {
+        "separation": 0.12804352891874096,
+        "source": "ATLAS2_964247671",
+        "n": "",
+        "analysis": {
+          "all_rows": 8260,
+          "before_1990": 8260,
+          "detections": 0,
+          "limits": 8260,
+          "limits_at_least_16": 52,
+          "usable": []
+        }
+      },
+      {
+        "separation": 10.34163695147863,
+        "source": "ATLAS2_964247672",
+        "n": ""
+      },
+      {
+        "separation": 11.531630014083591,
+        "source": "ATLAS2_964247673",
+        "n": "9"
+      },
+      {
+        "separation": 21.14981438030799,
+        "source": "ATLAS2_964247675",
+        "n": ""
+      },
+      {
+        "separation": 21.724615750590893,
+        "source": "ATLAS2_964344435",
+        "n": ""
+      },
+      {
+        "separation": 23.20534740020559,
+        "source": "ATLAS2_964344432",
+        "n": ""
+      },
+      {
+        "separation": 24.442049396410557,
+        "source": "ATLAS2_964247674",
+        "n": ""
+      },
+      {
+        "separation": 24.631033007984218,
+        "source": "ATLAS2_964247676",
+        "n": ""
+      },
+      {
+        "separation": 26.453770843485735,
+        "source": "ATLAS2_964344431",
+        "n": ""
+      },
+      {
+        "separation": 28.426936823828385,
+        "source": "ATLAS2_964247669",
+        "n": "28"
+      },
+      {
+        "separation": 28.94976774787975,
+        "source": "ATLAS2_964247677",
+        "n": ""
+      },
+      {
+        "separation": 29.176408393179088,
+        "source": "ATLAS2_964247670",
+        "n": ""
+      },
+      {
+        "separation": 30.07698035322039,
+        "source": "ATLAS2_964186018",
+        "n": "92"
+      },
+      {
+        "separation": 30.654282395042085,
+        "source": "ATLAS2_964344433",
+        "n": ""
+      },
+      {
+        "separation": 30.928682073370997,
+        "source": "ATLAS2_964247678",
+        "n": ""
+      },
+      {
+        "separation": 31.9826766677429,
+        "source": "ATLAS2_964247668",
+        "n": ""
+      },
+      {
+        "separation": 32.3020323598499,
+        "source": "ATLAS2_964186019",
+        "n": "6"
+      },
+      {
+        "separation": 33.07276351426128,
+        "source": "ATLAS2_964247679",
+        "n": "29"
+      },
+      {
+        "separation": 34.87962871949485,
+        "source": "ATLAS2_964344434",
+        "n": ""
+      },
+      {
+        "separation": 35.49134315690974,
+        "source": "ATLAS2_964344430",
+        "n": "14"
+      },
+      {
+        "separation": 37.72197769261316,
+        "source": "ATLAS2_964247681",
+        "n": ""
+      },
+      {
+        "separation": 38.12300616064035,
+        "source": "ATLAS2_964247680",
+        "n": ""
+      },
+      {
+        "separation": 39.45069075895504,
+        "source": "ATLAS2_964451505",
+        "n": "98"
+      },
+      {
+        "separation": 40.52498219286427,
+        "source": "ATLAS2_964345045",
+        "n": ""
+      },
+      {
+        "separation": 41.06041124232124,
+        "source": "ATLAS2_964345046",
+        "n": "13"
+      },
+      {
+        "separation": 42.61240416868677,
+        "source": "ATLAS2_964186017",
+        "n": ""
+      },
+      {
+        "separation": 42.81507123031062,
+        "source": "ATLAS2_964186014",
+        "n": ""
+      },
+      {
+        "separation": 44.26165097035193,
+        "source": "ATLAS2_964186025",
+        "n": ""
+      },
+      {
+        "separation": 44.86048765297289,
+        "source": "ATLAS2_964186021",
+        "n": ""
+      },
+      {
+        "separation": 44.9571958069353,
+        "source": "ATLAS2_964186023",
+        "n": ""
+      },
+      {
+        "separation": 44.96072533397888,
+        "source": "ATLAS2_964186015",
+        "n": ""
+      },
+      {
+        "separation": 46.71552816163112,
+        "source": "ATLAS2_964186020",
+        "n": "1"
+      },
+      {
+        "separation": 47.850477505526506,
+        "source": "ATLAS2_964247682",
+        "n": "2"
+      },
+      {
+        "separation": 49.32257920886991,
+        "source": "ATLAS2_964186022",
+        "n": ""
+      },
+      {
+        "separation": 49.894198139274074,
+        "source": "ATLAS2_964186016",
+        "n": ""
+      },
+      {
+        "separation": 50.26492983844882,
+        "source": "ATLAS2_964451502",
+        "n": "49"
+      },
+      {
+        "separation": 53.36723830431488,
+        "source": "ATLAS2_964186012",
+        "n": "2"
+      },
+      {
+        "separation": 53.600306083834134,
+        "source": "ATLAS2_964186013",
+        "n": "44"
+      },
+      {
+        "separation": 53.67413443443193,
+        "source": "ATLAS2_964247683",
+        "n": "3"
+      },
+      {
+        "separation": 54.97491820112077,
+        "source": "ATLAS2_964344429",
+        "n": ""
+      },
+      {
+        "separation": 57.28494274097494,
+        "source": "ATLAS2_964451504",
+        "n": ""
+      },
+      {
+        "separation": 57.63649490675247,
+        "source": "ATLAS2_964451501",
+        "n": ""
+      },
+      {
+        "separation": 57.73752706865302,
+        "source": "ATLAS2_964185339",
+        "n": ""
+      },
+      {
+        "separation": 58.081642904728064,
+        "source": "ATLAS2_964108279",
+        "n": ""
+      },
+      {
+        "separation": 58.858211179435116,
+        "source": "ATLAS2_964186024",
+        "n": "5"
+      },
+      {
+        "separation": 58.863306667181455,
+        "source": "ATLAS2_964451506",
+        "n": "304"
+      },
+      {
+        "separation": 59.08233705532588,
+        "source": "ATLAS2_964186026",
+        "n": ""
+      },
+      {
+        "separation": 59.33937257844453,
+        "source": "ATLAS2_964247684",
+        "n": ""
+      },
+      {
+        "separation": 59.49595054525553,
+        "source": "ATLAS2_964185338",
+        "n": "13"
+      },
+      {
+        "separation": 61.01290259723569,
+        "source": "ATLAS2_964185337",
+        "n": ""
+      },
+      {
+        "separation": 61.42789543644138,
+        "source": "ATLAS2_964108278",
+        "n": ""
+      },
+      {
+        "separation": 62.47357120020319,
+        "source": "ATLAS2_964247184",
+        "n": ""
+      },
+      {
+        "separation": 63.63825369363192,
+        "source": "ATLAS2_964344428",
+        "n": ""
+      },
+      {
+        "separation": 63.69372931844,
+        "source": "ATLAS2_964108277",
+        "n": ""
+      },
+      {
+        "separation": 64.70865857862397,
+        "source": "ATLAS2_964108275",
+        "n": ""
+      },
+      {
+        "separation": 67.8855686472268,
+        "source": "ATLAS2_964451500",
+        "n": ""
+      },
+      {
+        "separation": 67.98450496078081,
+        "source": "ATLAS2_964108271",
+        "n": ""
+      },
+      {
+        "separation": 70.8576680451745,
+        "source": "ATLAS2_964451498",
+        "n": ""
+      },
+      {
+        "separation": 71.77054010734213,
+        "source": "ATLAS2_964451509",
+        "n": "29"
+      },
+      {
+        "separation": 73.30990017638615,
+        "source": "ATLAS2_964451510",
+        "n": ""
+      },
+      {
+        "separation": 75.84978200490406,
+        "source": "ATLAS2_964451499",
+        "n": ""
+      }
+    ]
+  }
+}

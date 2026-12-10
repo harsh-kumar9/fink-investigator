@@ -1,0 +1,18 @@
+{
+  "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=124.1712104&dec=10.3422042&x=9&y=9&units=px&sector=46",
+  "retrieved_utc": "2026-11-26T07:07:10+00:00",
+  "sector": 46,
+  "camera": 1,
+  "ccd": 1,
+  "fits_name": "tess-s0046-1-1_124.171210_10.342204_9x9_astrocut.fits",
+  "fits_sha256": "fd7406c660ab96872167fae03ee9ce0d9b11463515083f623178c45e83e1bc0b",
+  "cube_sha256": "2bfa01db0629e9070e19b6c169ea3696dfdd4c0691d59a194e1458408fb46896",
+  "target_xy": [
+    4.233917469948951,
+    4.5944737501912565
+  ],
+  "all_cadences": 3707,
+  "retained": 3320,
+  "first_bjd": 2459552.0762807815,
+  "last_bjd": 2459578.7030028463
+}

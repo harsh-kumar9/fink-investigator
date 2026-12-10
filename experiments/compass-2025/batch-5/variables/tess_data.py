@@ -25,8 +25,8 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def sectors(case, fetch):
-    prefix = SRC / (case["id"] + "-tess-sectors")
+def sectors(case, fetch, sources=SRC):
+    prefix = sources / (case["id"] + "-tess-sectors")
     raw = prefix.with_suffix(".json")
     receipt = prefix.with_suffix(".receipt.json")
     url = (
@@ -59,10 +59,10 @@ def sectors(case, fetch):
     }
 
 
-def cube(case, sector, cam, ccd, fetch):
+def cube(case, sector, cam, ccd, fetch, sources=SRC):
     stem = case["id"] + f"-tess-{sector}"
-    receipt = SRC / (stem + ".json")
-    compressed = SRC / (stem + ".npz")
+    receipt = sources / (stem + ".json")
+    compressed = sources / (stem + ".npz")
     url = (
         BASE
         + "astrocut?"

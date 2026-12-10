@@ -26,8 +26,10 @@ def robust_scatter(values):
     return float(1.4826 * np.median(np.abs(values - np.median(values))))
 
 
-def aperture(img, x, y):
+def aperture(img, x, y, radius=4):
     # Subpixel weights keep the fixed sky position independent of the brightest pixel.
+    if not 0 < radius <= 4:
+        raise ValueError("Aperture must fit inside the four-pixel source region")
     cx, cy = round(x), round(y)
     if not (12 <= cx < img.shape[1] - 12 and 12 <= cy < img.shape[0] - 12):
         return None
@@ -41,7 +43,7 @@ def aperture(img, x, y):
     weights = np.zeros(stamp.shape)
     for i in (-0.375, -0.125, 0.125, 0.375):
         for j in (-0.375, -0.125, 0.125, 0.375):
-            weights += ((dx + i) ** 2 + (dy + j) ** 2 <= 16) / 16
+            weights += ((dx + i) ** 2 + (dy + j) ** 2 <= radius**2) / 16
     return float(np.sum((stamp[r2 < 21] - np.median(sky)) * weights[r2 < 21]))
 
 

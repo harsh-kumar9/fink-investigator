@@ -1,0 +1,39 @@
+{
+  "method": "local_crop",
+  "original_url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2024/0519/226424/ztf_20240519226424_000417_zg_c09_o_q3_sciimg.fits",
+  "original_bytes": 37872000,
+  "retrieved_utc": "2026-12-10T18:33:34+00:00",
+  "transfers": [
+    {
+      "requested_bytes": [
+        0,
+        65535
+      ],
+      "http_status": 200,
+      "received_bytes": 37872000,
+      "sha256": "f2c95b7dd271e1c95a5aefae310396842e085e52e9da773c539281df8088e865"
+    }
+  ],
+  "slice_xy_zero_based_half_open": [
+    324,
+    1157,
+    547,
+    1380
+  ],
+  "source_header_bytes": 23040,
+  "size_arcsec": 225,
+  "sha256_cutout": "986adc1384dba84dc4ff9876c831bffdaccf45c061659e5b272d944b505c176a",
+  "requested": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2024/0519/226424/ztf_20240519226424_000417_zg_c09_o_q3_sciimg.fits?center=152.3839616%2C-2.0318335&size=225arcsec&gzip=false",
+  "sha256": "986adc1384dba84dc4ff9876c831bffdaccf45c061659e5b272d944b505c176a",
+  "attempts_before_success": [
+    {
+      "method": "service",
+      "curl_status": 22
+    },
+    {
+      "method": "alternate",
+      "curl_status": 22
+    }
+  ],
+  "archived_utc": "2026-12-10T18:33:34+00:00"
+}

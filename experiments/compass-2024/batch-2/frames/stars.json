@@ -1,0 +1,5 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+2000+oid%2Cra%2Cdec%2Cfield%2Cccdid%2Cqid%2Cfid%2Cnobs%2Cmeanmag+FROM+ztf_objects_dr24+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C152.3839616%2C-2.0318335%2C0.030%29%29%3D1+AND+fid%3D2",
+  "sha256_uncompressed": "90a596c8ff4914456d69a8c3884c801a828080d364a41f75b955d510367e2b29",
+  "retrieved_utc": "2026-12-10T18:30:57+00:00"
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ZTF18aaaxsnp",
+    "checked_image_candids": [
+      "1036544151915015013",
+      "1549215971915010014",
+      "2616188031915015033"
+    ],
+    "gaia_rows_60arcsec": 6,
+    "nearby_5arcsec": [
+      {
+        "id": "648583359264385024",
+        "g_mag": 14.816616,
+        "ref_epoch": 2016.0,
+        "ref_ra": 124.17129714179,
+        "ref_dec": 10.34216396047,
+        "proper_motion_applied": true,
+        "ref_separation_arcsec": 0.34,
+        "anchor_separation_arcsec": 0.345,
+        "positive": {
+          "date_count": 96,
+          "median_xy_arcsec": [
+            0.039,
+            -0.051
+          ],
+          "median_distance_arcsec": 0.19,
+          "p90_distance_arcsec": 0.481
+        },
+        "negative": {
+          "date_count": 19,
+          "median_xy_arcsec": [
+            0.006,
+            0.005
+          ],
+          "median_distance_arcsec": 0.054,
+          "p90_distance_arcsec": 0.11
+        }
+      },
+      {
+        "id": "648583354969875072",
+        "g_mag": 20.400717,
+        "ref_epoch": 2016.0,
+        "ref_ra": 124.17072577342,
+        "ref_dec": 10.34341729846,
+        "proper_motion_applied": true,
+        "ref_separation_arcsec": 4.692,
+        "anchor_separation_arcsec": 4.665,
+        "positive": {
+          "date_count": 96,
+          "median_xy_arcsec": [
+            2.065,
+            -4.559
+          ],
+          "median_distance_arcsec": 5.02,
+          "p90_distance_arcsec": 5.272
+        },
+        "negative": {
+          "date_count": 19,
+          "median_xy_arcsec": [
+            2.033,
+            -4.499
+          ],
+          "median_distance_arcsec": 4.942,
+          "p90_distance_arcsec": 5.052
+        }
+      }
+    ],
+    "moving_star_tracks": [],
+    "nearest_two_at_anchor": [
+      {
+        "id": "648583359264385024",
+        "separation_arcsec": 0.345
+      },
+      {
+        "id": "648583354969875072",
+        "separation_arcsec": 4.665
+      }
+    ]
+  },
+  {
+    "id": "ZTF24aaktwky",
+    "checked_image_candids": [
+      "2670278723415015002",
+      "2679193123415015001"
+    ],
+    "gaia_rows_60arcsec": 3,
+    "nearby_5arcsec": [
+      {
+        "id": "3829034331604273792",
+        "g_mag": 20.648617,
+        "ref_epoch": 2016.0,
+        "ref_ra": 152.38396259754,
+        "ref_dec": -2.03184098835,
+        "proper_motion_applied": false,
+        "ref_separation_arcsec": 0.027,
+        "anchor_separation_arcsec": 0.027,
+        "positive": {
+          "date_count": 3,
+          "median_xy_arcsec": [
+            -0.008,
+            0.008
+          ],
+          "median_distance_arcsec": 0.028,
+          "p90_distance_arcsec": 0.063
+        },
+        "negative": {
+          "date_count": 0,
+          "median_xy_arcsec": null,
+          "median_distance_arcsec": null,
+          "p90_distance_arcsec": null
+        }
+      }
+    ],
+    "moving_star_tracks": [],
+    "nearest_two_at_anchor": [
+      {
+        "id": "3829034331604273792",
+        "separation_arcsec": 0.027
+      },
+      {
+        "id": "3829035087518398464",
+        "separation_arcsec": 38.781
+      }
+    ]
+  },
+  {
+    "id": "ZTF18abckrpd",
+    "checked_image_candids": [
+      "1036271232215010111",
+      "1699366092215015016",
+      "2740428842215015027"
+    ],
+    "gaia_rows_60arcsec": 73,
+    "nearby_5arcsec": [
+      {
+        "id": "428649212295192704",
+        "g_mag": 19.288031,
+        "ref_epoch": 2016.0,
+        "ref_ra": 7.02268860602,
+        "ref_dec": 60.67209074587,
+        "proper_motion_applied": true,
+        "ref_separation_arcsec": 0.16,
+        "anchor_separation_arcsec": 0.177,
+        "positive": {
+          "date_count": 82,
+          "median_xy_arcsec": [
+            0.144,
+            -0.043
+          ],
+          "median_distance_arcsec": 0.182,
+          "p90_distance_arcsec": 0.368
+        },
+        "negative": {
+          "date_count": 82,
+          "median_xy_arcsec": [
+            -0.092,
+            0.033
+          ],
+          "median_distance_arcsec": 0.131,
+          "p90_distance_arcsec": 0.26
+        }
+      }
+    ],
+    "moving_star_tracks": [],
+    "nearest_two_at_anchor": [
+      {
+        "id": "428649212295192704",
+        "separation_arcsec": 0.177
+      },
+      {
+        "id": "428649216601770368",
+        "separation_arcsec": 10.384
+      }
+    ]
+  }
+]

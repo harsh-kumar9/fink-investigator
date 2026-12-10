@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "ZTF18aaaxsnp-apass.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat",
+      "params": {
+        "refcat": "apass",
+        "ra_deg": 124.1712104,
+        "dec_deg": 10.3422042,
+        "radius_arcsec": 60
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-11-26T07:06:03+00:00",
+      "sha256_uncompressed": "f6c491acdbab839f36c5efb33c03a9dc36bd90da814b8a0743ac70312c4ea20b"
+    },
+    "ZTF18aaaxsnp-atlas.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat",
+      "params": {
+        "refcat": "atlas",
+        "ra_deg": 124.1712104,
+        "dec_deg": 10.3422042,
+        "radius_arcsec": 60
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-11-26T07:06:04+00:00",
+      "sha256_uncompressed": "f5e8e176e17c106e2e1fc58bcefc993f8c1538f155a0bf3a937154bd6f18ba33"
+    },
+    "ZTF24aaktwky-apass.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat",
+      "params": {
+        "refcat": "apass",
+        "ra_deg": 152.3839616,
+        "dec_deg": -2.0318335,
+        "radius_arcsec": 60
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-11-26T07:06:04+00:00",
+      "sha256_uncompressed": "baae6934f307d9e6ce25d9636f724ae3588af9bb5da175840b40d9c31595aed6"
+    },
+    "ZTF24aaktwky-atlas.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat",
+      "params": {
+        "refcat": "atlas",
+        "ra_deg": 152.3839616,
+        "dec_deg": -2.0318335,
+        "radius_arcsec": 60
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-11-26T07:06:04+00:00",
+      "sha256_uncompressed": "797811ccbc978b81ad769e7017ff04dcdff5143313338cf57d4c3a424d3e75eb"
+    },
+    "ZTF18abckrpd-apass.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat",
+      "params": {
+        "refcat": "apass",
+        "ra_deg": 7.0227792,
+        "dec_deg": 60.6720942,
+        "radius_arcsec": 60
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-11-26T07:06:04+00:00",
+      "sha256_uncompressed": "a3d14ead09328cea683b814be2a812d661c0c90e89eb0b8c9202f141cc3cccc0"
+    },
+    "ZTF18abckrpd-atlas.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/querycat",
+      "params": {
+        "refcat": "atlas",
+        "ra_deg": 7.0227792,
+        "dec_deg": 60.6720942,
+        "radius_arcsec": 60
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-11-26T07:06:04+00:00",
+      "sha256_uncompressed": "30a26c2f4ad8e154f9444c5478bf63f265061e9c2bb3dd2b42fb4a147e5d206e"
+    },
+    "ZTF18aaaxsnp-apass-lc-408164111102032.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve",
+      "params": {
+        "refcat": "apass",
+        "ref_number": 408164111102032,
+        "gsc_bin_index": 99637759
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-12-10T18:28:03+00:00",
+      "sha256_uncompressed": "415ee1d8bca87b3d0d433870bf5c685fad17e3f13a162032a29136f942bd4cf1"
+    },
+    "ZTF18aaaxsnp-atlas-lc-9744378337.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve",
+      "params": {
+        "refcat": "atlas",
+        "ref_number": 9744378337,
+        "gsc_bin_index": 99637759
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-12-10T18:28:04+00:00",
+      "sha256_uncompressed": "aa570ff3ec4d7083c00e47041ef35d464888a1a1b8a7b6614e96ddae30b266bb"
+    },
+    "ZTF18abckrpd-atlas-lc-9964247671.json.gz": {
+      "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/lightcurve",
+      "params": {
+        "refcat": "atlas",
+        "ref_number": 9964247671,
+        "gsc_bin_index": 158138868
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-12-10T18:28:05+00:00",
+      "sha256_uncompressed": "fda0609b493b9a4648fa41eafce728cf060bf0a6f320441128ed5f16f6306f4c"
+    }
+  }
+}

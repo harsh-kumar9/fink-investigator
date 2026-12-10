@@ -23,14 +23,16 @@ def compare(data, expected):
     )
 
 
-def queue_and_direct(batch, out, previous):
-    packets = [YEAR / p for p in previous]
+def queue_and_direct(batch, out, previous, excluded=()):
+    year = batch.parent
+    packets = [year / p for p in previous]
     execute(
         ROOT / "compass.py",
         "--snapshot",
-        YEAR / "snapshot",
+        year / "snapshot",
         "--out",
         out,
+        *[value for p in excluded for value in ("--exclude-ledger", p)],
         *[value for p in packets for value in ("--reviewed-packet", p)]
     )
     for name in ("packet.json", "ledger.json", "calibration.json"):
@@ -41,7 +43,7 @@ def queue_and_direct(batch, out, previous):
     execute(
         ROOT / "compass_direct.py",
         "--snapshot",
-        YEAR / "snapshot",
+        year / "snapshot",
         "--ledger",
         out / "ledger.json",
         "--sources",

@@ -1,0 +1,954 @@
+{
+  "half_width_hours": 6.56607,
+  "training_through": "2021-02-06",
+  "thresholds": {
+    "0.7": {
+      "red_calibration_n": 28,
+      "centers": {
+        "tess": 2458005.1873482,
+        "css": 2458005.2408544,
+        "asas": 2458005.2772649,
+        "gaia": 2458005.1872819,
+        "atlas": 2458004.7779185,
+        "half": 2458005.2408448,
+        "atlas_short": 2458005.5389841,
+        "absolute_tess_hjd": 2458005.2532866,
+        "absolute_tess_bjd": 2458005.2532866
+      },
+      "tests": {
+        "r_later": {
+          "tess": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.46568
+          },
+          "css": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.62831
+          },
+          "asas": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.53622
+          },
+          "gaia": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.46471
+          },
+          "atlas": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 4,
+            "false_positives": 2,
+            "missed": 10,
+            "median_distance_to_minimum_hours": 13.79237
+          },
+          "half": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.62854
+          },
+          "atlas_short": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 3,
+            "false_positives": 9,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 12.38848
+          },
+          "absolute_tess_hjd": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.4164
+          },
+          "absolute_tess_bjd": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.39601
+          }
+        },
+        "r_post_anchor": {
+          "tess": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.47807
+          },
+          "css": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.02345
+          },
+          "asas": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 7,
+            "false_positives": 1,
+            "missed": 2,
+            "median_distance_to_minimum_hours": 4.08335
+          },
+          "gaia": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.47415
+          },
+          "atlas": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 0,
+            "false_positives": 7,
+            "missed": 9,
+            "median_distance_to_minimum_hours": 23.77526
+          },
+          "half": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.02368
+          },
+          "atlas_short": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 0,
+            "false_positives": 18,
+            "missed": 9,
+            "median_distance_to_minimum_hours": 18.78412
+          },
+          "absolute_tess_hjd": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.58572
+          },
+          "absolute_tess_bjd": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.56662
+          }
+        },
+        "g_later": {
+          "tess": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.73398
+          },
+          "css": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.69209
+          },
+          "asas": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 12,
+            "false_positives": 0,
+            "missed": 1,
+            "median_distance_to_minimum_hours": 2.97723
+          },
+          "gaia": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.7322
+          },
+          "atlas": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 2,
+            "false_positives": 1,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 13.2036
+          },
+          "half": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.69232
+          },
+          "atlas_short": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 2,
+            "false_positives": 9,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 12.47146
+          },
+          "absolute_tess_hjd": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.82245
+          },
+          "absolute_tess_bjd": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.80259
+          }
+        },
+        "g_post_anchor": {
+          "tess": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.21645
+          },
+          "css": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 0.94108
+          },
+          "asas": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.89179
+          },
+          "gaia": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.21668
+          },
+          "atlas": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 0,
+            "false_positives": 10,
+            "missed": 8,
+            "median_distance_to_minimum_hours": 24.79937
+          },
+          "half": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 0.94108
+          },
+          "atlas_short": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 0,
+            "false_positives": 8,
+            "missed": 8,
+            "median_distance_to_minimum_hours": 18.03845
+          },
+          "absolute_tess_hjd": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 3.68246
+          },
+          "absolute_tess_bjd": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 3.66332
+          }
+        }
+      },
+      "unique_calendar_days": 190,
+      "unique_deep_dates": 27,
+      "deep_cycle_count": 27,
+      "sampled_cycles": 110
+    },
+    "0.65": {
+      "red_calibration_n": 28,
+      "centers": {
+        "tess": 2458005.1873482,
+        "css": 2458005.2408544,
+        "asas": 2458005.2772649,
+        "gaia": 2458005.1872819,
+        "atlas": 2458004.7779185,
+        "half": 2458005.2408448,
+        "atlas_short": 2458005.5389841,
+        "absolute_tess_hjd": 2458005.2532866,
+        "absolute_tess_bjd": 2458005.2532866
+      },
+      "tests": {
+        "r_later": {
+          "tess": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.46568
+          },
+          "css": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.62831
+          },
+          "asas": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.53622
+          },
+          "gaia": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.46471
+          },
+          "atlas": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 4,
+            "false_positives": 2,
+            "missed": 10,
+            "median_distance_to_minimum_hours": 13.79237
+          },
+          "half": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.62854
+          },
+          "atlas_short": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 3,
+            "false_positives": 9,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 12.38848
+          },
+          "absolute_tess_hjd": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.4164
+          },
+          "absolute_tess_bjd": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.39601
+          }
+        },
+        "r_post_anchor": {
+          "tess": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.47807
+          },
+          "css": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.02345
+          },
+          "asas": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 7,
+            "false_positives": 1,
+            "missed": 2,
+            "median_distance_to_minimum_hours": 4.08335
+          },
+          "gaia": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.47415
+          },
+          "atlas": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 0,
+            "false_positives": 7,
+            "missed": 9,
+            "median_distance_to_minimum_hours": 23.77526
+          },
+          "half": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.02368
+          },
+          "atlas_short": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 0,
+            "false_positives": 18,
+            "missed": 9,
+            "median_distance_to_minimum_hours": 18.78412
+          },
+          "absolute_tess_hjd": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.58572
+          },
+          "absolute_tess_bjd": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.56662
+          }
+        },
+        "g_later": {
+          "tess": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.73398
+          },
+          "css": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.69209
+          },
+          "asas": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 12,
+            "false_positives": 0,
+            "missed": 1,
+            "median_distance_to_minimum_hours": 2.97723
+          },
+          "gaia": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.7322
+          },
+          "atlas": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 2,
+            "false_positives": 1,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 13.2036
+          },
+          "half": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.69232
+          },
+          "atlas_short": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 2,
+            "false_positives": 9,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 12.47146
+          },
+          "absolute_tess_hjd": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.82245
+          },
+          "absolute_tess_bjd": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.80259
+          }
+        },
+        "g_post_anchor": {
+          "tess": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.21645
+          },
+          "css": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 0.94108
+          },
+          "asas": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.89179
+          },
+          "gaia": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.21668
+          },
+          "atlas": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 0,
+            "false_positives": 10,
+            "missed": 8,
+            "median_distance_to_minimum_hours": 24.79937
+          },
+          "half": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 0.94108
+          },
+          "atlas_short": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 0,
+            "false_positives": 8,
+            "missed": 8,
+            "median_distance_to_minimum_hours": 18.03845
+          },
+          "absolute_tess_hjd": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 3.68246
+          },
+          "absolute_tess_bjd": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 3.66332
+          }
+        }
+      },
+      "unique_calendar_days": 190,
+      "unique_deep_dates": 27,
+      "deep_cycle_count": 27,
+      "sampled_cycles": 110
+    },
+    "0.6": {
+      "red_calibration_n": 27,
+      "centers": {
+        "tess": 2458005.1944458,
+        "css": 2458005.2469485,
+        "asas": 2458005.282675,
+        "gaia": 2458005.1943807,
+        "atlas": 2458004.7926487,
+        "half": 2458005.2468986,
+        "atlas_short": 2458005.5394408,
+        "absolute_tess_hjd": 2458005.2532866,
+        "absolute_tess_bjd": 2458005.2532866
+      },
+      "tests": {
+        "r_later": {
+          "tess": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.29534
+          },
+          "css": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.48205
+          },
+          "asas": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.40638
+          },
+          "gaia": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.29434
+          },
+          "atlas": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 4,
+            "false_positives": 2,
+            "missed": 10,
+            "median_distance_to_minimum_hours": 14.14589
+          },
+          "half": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.48325
+          },
+          "atlas_short": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 3,
+            "false_positives": 9,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 12.37752
+          },
+          "absolute_tess_hjd": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.4164
+          },
+          "absolute_tess_bjd": {
+            "n": 84,
+            "observed_deep": 14,
+            "hits": 14,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.39601
+          }
+        },
+        "r_post_anchor": {
+          "tess": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.33037
+          },
+          "css": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.87719
+          },
+          "asas": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 7,
+            "false_positives": 1,
+            "missed": 2,
+            "median_distance_to_minimum_hours": 3.95351
+          },
+          "gaia": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.33406
+          },
+          "atlas": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 0,
+            "false_positives": 7,
+            "missed": 9,
+            "median_distance_to_minimum_hours": 24.12878
+          },
+          "half": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 1,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.87838
+          },
+          "atlas_short": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 0,
+            "false_positives": 18,
+            "missed": 9,
+            "median_distance_to_minimum_hours": 18.77316
+          },
+          "absolute_tess_hjd": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.58572
+          },
+          "absolute_tess_bjd": {
+            "n": 68,
+            "observed_deep": 9,
+            "hits": 9,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.56662
+          }
+        },
+        "g_later": {
+          "tess": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.56363
+          },
+          "css": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.54583
+          },
+          "asas": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.84739
+          },
+          "gaia": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.56182
+          },
+          "atlas": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 2,
+            "false_positives": 1,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 13.55712
+          },
+          "half": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.54703
+          },
+          "atlas_short": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 2,
+            "false_positives": 9,
+            "missed": 11,
+            "median_distance_to_minimum_hours": 12.4605
+          },
+          "absolute_tess_hjd": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.82245
+          },
+          "absolute_tess_bjd": {
+            "n": 75,
+            "observed_deep": 13,
+            "hits": 13,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 1.80259
+          }
+        },
+        "g_post_anchor": {
+          "tess": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.27028
+          },
+          "css": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 0.94108
+          },
+          "asas": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.76195
+          },
+          "gaia": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 2.27399
+          },
+          "atlas": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 0,
+            "false_positives": 10,
+            "missed": 8,
+            "median_distance_to_minimum_hours": 25.1529
+          },
+          "half": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 0.94108
+          },
+          "atlas_short": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 0,
+            "false_positives": 8,
+            "missed": 8,
+            "median_distance_to_minimum_hours": 18.02749
+          },
+          "absolute_tess_hjd": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 3.68246
+          },
+          "absolute_tess_bjd": {
+            "n": 54,
+            "observed_deep": 8,
+            "hits": 8,
+            "false_positives": 0,
+            "missed": 0,
+            "median_distance_to_minimum_hours": 3.66332
+          }
+        }
+      },
+      "unique_calendar_days": 190,
+      "unique_deep_dates": 27,
+      "deep_cycle_count": 27,
+      "sampled_cycles": 110
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/mast_catalogs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1000+objid%2Cuniquepspsfwid%2Cforcedwarpid%2Cdetectid%2Cfilterid%2Cobstime%2Cfpsfflux%2Cfpsffluxerr%2Cfpsfqfperfect%2Cfpsfchisq%2Cfinfoflag%2Cfinfoflag2%2Cfinfoflag3+FROM+ps1_dr2.forced_warp_measurement+WHERE+objid%3D105561523840142230+ORDER+BY+obstime%2Cuniquepspsfwid",
+  "sha256_uncompressed": "1ca76a7cfde00486309dede5f2ef9fb73ef881a23cdba3b303c405e588115a24",
+  "retrieved_utc": "2026-11-26T07:05:05+00:00"
+}

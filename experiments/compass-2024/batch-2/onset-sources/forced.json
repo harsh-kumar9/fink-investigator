@@ -1,0 +1,5 @@
+{
+  "url": "https://tap.alerce.online/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10000+oid%2Cpid%2Cmjd%2Cfid%2Cmag%2Ce_mag%2Cisdiffpos%2Cfield%2Crcid%2Crfid%2Cprocstatus%2Cdubious%2Cmagzpsci%2Cdiffmaglim%2Csciinpseeing+FROM+ztf.forced_photometry+WHERE+oid%3D%27ZTF24aaktwky%27",
+  "sha256_uncompressed": "5ed2748f46f44535a144960ba040806f68fdbbab5016d6a9b11ef190f80c76d3",
+  "retrieved_utc": "2026-11-26T07:05:42+00:00"
+}

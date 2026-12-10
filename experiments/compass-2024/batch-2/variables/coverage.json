@@ -1,0 +1,189 @@
+{
+  "later_ztf": {
+    "g": {
+      "all_later_dates": 129,
+      "near_primary": 6,
+      "near_secondary": 0
+    },
+    "r": {
+      "all_later_dates": 152,
+      "near_primary": 9,
+      "near_secondary": 0
+    }
+  },
+  "tess_pairs": [
+    {
+      "sector": 7,
+      "cycle": 70,
+      "n_primary": 6,
+      "n_secondary": 7,
+      "primary_flux": 0.412619,
+      "secondary_flux": 0.757438,
+      "difference_3x3": 0.344819,
+      "difference_1x1": 0.305075
+    },
+    {
+      "sector": 7,
+      "cycle": 72,
+      "n_primary": 6,
+      "n_secondary": 7,
+      "primary_flux": 0.435243,
+      "secondary_flux": 0.779375,
+      "difference_3x3": 0.344132,
+      "difference_1x1": 0.332989
+    },
+    {
+      "sector": 34,
+      "cycle": 176,
+      "n_primary": 20,
+      "n_secondary": 21,
+      "primary_flux": 0.450479,
+      "secondary_flux": 0.773836,
+      "difference_3x3": 0.323357,
+      "difference_1x1": 0.315527
+    },
+    {
+      "sector": 34,
+      "cycle": 177,
+      "n_primary": 13,
+      "n_secondary": 20,
+      "primary_flux": 0.448538,
+      "secondary_flux": 0.77207,
+      "difference_3x3": 0.323532,
+      "difference_1x1": 0.278825
+    },
+    {
+      "sector": 34,
+      "cycle": 178,
+      "n_primary": 20,
+      "n_secondary": 20,
+      "primary_flux": 0.445353,
+      "secondary_flux": 0.785595,
+      "difference_3x3": 0.340242,
+      "difference_1x1": 0.36828
+    },
+    {
+      "sector": 44,
+      "cycle": 215,
+      "n_primary": 20,
+      "n_secondary": 20,
+      "primary_flux": 0.453523,
+      "secondary_flux": 0.781712,
+      "difference_3x3": 0.328189,
+      "difference_1x1": 0.29763
+    },
+    {
+      "sector": 44,
+      "cycle": 216,
+      "n_primary": 2,
+      "n_secondary": 20,
+      "primary_flux": 0.433574,
+      "secondary_flux": 0.788555,
+      "difference_3x3": 0.354981,
+      "difference_1x1": 0.379926
+    },
+    {
+      "sector": 44,
+      "cycle": 217,
+      "n_primary": 20,
+      "n_secondary": 20,
+      "primary_flux": 0.45524,
+      "secondary_flux": 0.779187,
+      "difference_3x3": 0.323946,
+      "difference_1x1": 0.247596
+    },
+    {
+      "sector": 45,
+      "cycle": 218,
+      "n_primary": 21,
+      "n_secondary": 20,
+      "primary_flux": 0.428791,
+      "secondary_flux": 0.774653,
+      "difference_3x3": 0.345862,
+      "difference_1x1": 0.380547
+    },
+    {
+      "sector": 45,
+      "cycle": 219,
+      "n_primary": 20,
+      "n_secondary": 20,
+      "primary_flux": 0.438963,
+      "secondary_flux": 0.792416,
+      "difference_3x3": 0.353452,
+      "difference_1x1": 0.325858
+    },
+    {
+      "sector": 45,
+      "cycle": 220,
+      "n_primary": 20,
+      "n_secondary": 20,
+      "primary_flux": 0.436094,
+      "secondary_flux": 0.778578,
+      "difference_3x3": 0.342484,
+      "difference_1x1": 0.343375
+    },
+    {
+      "sector": 46,
+      "cycle": 222,
+      "n_primary": 19,
+      "n_secondary": 20,
+      "primary_flux": 0.419442,
+      "secondary_flux": 0.770982,
+      "difference_3x3": 0.35154,
+      "difference_1x1": 0.328669
+    },
+    {
+      "sector": 46,
+      "cycle": 224,
+      "n_primary": 20,
+      "n_secondary": 20,
+      "primary_flux": 0.416724,
+      "secondary_flux": 0.763576,
+      "difference_3x3": 0.346852,
+      "difference_1x1": 0.339331
+    },
+    {
+      "sector": 61,
+      "cycle": 281,
+      "n_primary": 61,
+      "n_secondary": 60,
+      "primary_flux": 0.45397,
+      "secondary_flux": 0.781754,
+      "difference_3x3": 0.327784,
+      "difference_1x1": 0.298973
+    },
+    {
+      "sector": 61,
+      "cycle": 282,
+      "n_primary": 60,
+      "n_secondary": 60,
+      "primary_flux": 0.462578,
+      "secondary_flux": 0.7676,
+      "difference_3x3": 0.305022,
+      "difference_1x1": 0.362401
+    },
+    {
+      "sector": 61,
+      "cycle": 283,
+      "n_primary": 60,
+      "n_secondary": 60,
+      "primary_flux": 0.461711,
+      "secondary_flux": 0.792738,
+      "difference_3x3": 0.331027,
+      "difference_1x1": 0.270786
+    }
+  ],
+  "paired_count": 16,
+  "tess_difference_range": {
+    "difference_3x3": [
+      0.305022,
+      0.341363,
+      0.354981
+    ],
+    "difference_1x1": [
+      0.247596,
+      0.327264,
+      0.380547
+    ]
+  }
+}

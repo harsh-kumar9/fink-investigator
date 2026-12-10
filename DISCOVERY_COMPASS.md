@@ -16,9 +16,9 @@ For a faint source present in the reference image, compare the signed difference
 
 The first three rows have label-blind routing rules. The fourth has a separate centroid search. The last is a recovery procedure for candidates encountered anywhere in the pipeline. A route score sets review order. It is neither a probability of discovery nor an astrophysical classification.
 
-## Resume the 2025 queue
+## Resume the 2025 and 2024 queues
 
-The fifth round used the final eligible recent-onset source in the 2025 sample. **53 unique positions remain** on the recurrent and fading routes. The independent 2024 search added a fresh year with ten eligible positions left after its first packet. The two commands below advance the respective queues and preserve their original ranks. [Fifth-round findings](experiments/compass-2025/batch-5/README.md) · [2025 queue](experiments/compass-2025/batch-5/results/report.md) · [2024 findings and queue](experiments/compass-2024/README.md)
+The fifth round used the final eligible recent-onset source in the 2025 sample. **53 unique positions remain** on the recurrent and fading routes. The 2024 cohort has **seven unique positions** left after two packets. All eligible recent-onset sources in both samples have been reviewed. The two commands below advance the respective queues and preserve their original ranks. [Fifth-round findings](experiments/compass-2025/batch-5/README.md) · [2025 queue](experiments/compass-2025/batch-5/results/report.md) · [2024 findings and queue](experiments/compass-2024/batch-2/README.md)
 
 ```sh
 base=experiments/compass-2025
@@ -28,11 +28,18 @@ python3 compass.py --snapshot "$base/snapshot" --out runs/compass-2025-batch-6 \
   --reviewed-packet "$base/batch-4/results/packet.json" --reviewed-packet "$base/batch-5/results/packet.json"
 
 other=experiments/compass-2024
-python3 compass.py --snapshot "$other/snapshot" --out runs/compass-2024-batch-2 \
-  --exclude-ledger "$base/results/ledger.json" --reviewed-packet "$other/results/packet.json"
+python3 compass.py --snapshot "$other/snapshot" --out runs/compass-2024-batch-3 \
+  --exclude-ledger "$base/results/ledger.json" --reviewed-packet "$other/results/packet.json" \
+  --reviewed-packet "$other/batch-2/results/packet.json"
 ```
 
-Three checks from the fifth round travel to other sources.
+Three additional tests came out of the 2024 search.
+
+* **Check what the broker missed between alerts.** Inventory all filters in the original survey images, including the i band. At ROTSE3 J100932 six extra visits dated a sharp drop and a renewed rise. Vary the aperture radius, drop individual standards, and run identical sky apertures through both dates. [Original images and sensitivity analysis](experiments/compass-2024/batch-2/README.md#how-much-light-returned)
+* **Time the infrared visit before interpreting a match.** Count scans separately from overlapping frames. Check that comparison stars were visible in earlier scans, then repeat the search at offset positions. NEOWISE caught the early decline of ROTSE3 J100932 and missed the later rise. [Infrared coverage and controls](experiments/compass-2024/batch-2/README.md#an-infrared-detection-during-the-decline)
+* **Test both minima on fresh orbits.** A ground survey can sample the primary eclipse repeatedly and miss the secondary near its center. Time the ingress and egress on a high-cadence instrument, freeze the clock and predict additional eclipses. Compare published alternatives on the same dates with the same epoch calibration. [Eclipse times and coverage](experiments/compass-2024/batch-2/variables/README.md) · [Later TESS experiment](experiments/compass-2024/batch-2/variables/later.json)
+
+Three checks from the fifth 2025 round apply to other sources.
 
 * **Separate a peak sequence from a lasting clock.** Measure intervening faint returns and compare peak strengths in the same filter. Try the same rule in independent seasons. For a coarse-pixel telescope, localize the variable signal on difference images and shift the time series as a control. [MGAB-V960 with ZTF and TESS](experiments/compass-2025/batch-5/variables/README.md)
 * **Resolve the host before interpreting a faint pre-event source.** Center the event on a registered deep image, propagate reference-star positions to the image epoch and measure offset positions on equally bright host structure. State the aperture and local depth. [Subaru, DECam and Hubble at SN 2025xza](experiments/compass-2025/batch-5/images/host/hst/README.md)

@@ -1,0 +1,5 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+100+oid%2Cra%2Cdec%2Cfield%2Cccdid%2Cqid%2Cfid%2Cnobs+FROM+ztf_objects_dr24+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C124.1712104%2C10.3422042%2C0.000416666667%29%29%3D1+AND+fid+IN+%281%2C2%29",
+  "sha256_uncompressed": "5150187b3c0dd16a8cf96757b84cabd7f3d953e23b64777bcd8b71f84cda62cf",
+  "retrieved_utc": "2026-11-26T07:04:47+00:00"
+}

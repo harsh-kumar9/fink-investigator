@@ -1,0 +1,62 @@
+{
+  "id": "ZTF24aaktwky",
+  "selection": "Earliest and middle usable prior dates in the alert band, plus the alert.",
+  "epochs": [
+    {
+      "date_utc": "2024-04-24",
+      "jd": 2460424.7787269,
+      "candid": "2670278723415015002",
+      "filter": 1,
+      "isdiffpos": "t",
+      "diff_mag": 14.333187,
+      "images": [
+        {
+          "kind": "Science",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF24aaktwky&candid=2670278723415015002&kind=Science",
+          "file": "2670278723415015002-science.png",
+          "sha256": "09cb834433b018e29fb43cce17478f2899a48aea5e688ff5db1425623258a982"
+        },
+        {
+          "kind": "Template",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF24aaktwky&candid=2670278723415015002&kind=Template",
+          "file": "2670278723415015002-template.png",
+          "sha256": "dc8ac36054cff42ba7d7ba53706c040377d28b79add265cde71433f8be0ac302"
+        },
+        {
+          "kind": "Difference",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF24aaktwky&candid=2670278723415015002&kind=Difference",
+          "file": "2670278723415015002-difference.png",
+          "sha256": "e3083a3de088477bc52e69c938be00b2345761a0481a5d064b37070e9cf6b3fc"
+        }
+      ]
+    },
+    {
+      "date_utc": "2024-05-03",
+      "jd": 2460433.693125,
+      "candid": "2679193123415015001",
+      "filter": 1,
+      "isdiffpos": "t",
+      "diff_mag": 15.784251,
+      "images": [
+        {
+          "kind": "Science",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF24aaktwky&candid=2679193123415015001&kind=Science",
+          "file": "2679193123415015001-science.png",
+          "sha256": "145b5949006e9bbd5ba7abe2a7089f6bf686d38f253341889b941ae96022bacd"
+        },
+        {
+          "kind": "Template",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF24aaktwky&candid=2679193123415015001&kind=Template",
+          "file": "2679193123415015001-template.png",
+          "sha256": "dac66ad1c3c9e94dba769dad6e8511fd5eb7d7d75c9902fbfa14a045f8a2f3b1"
+        },
+        {
+          "kind": "Difference",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF24aaktwky&candid=2679193123415015001&kind=Difference",
+          "file": "2679193123415015001-difference.png",
+          "sha256": "9f156eed23b37f08e33a3da94c3584a49c40272216da184f857c2b94d5107ce8"
+        }
+      ]
+    }
+  ]
+}

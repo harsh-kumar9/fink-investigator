@@ -1,0 +1,240 @@
+{
+  "ROTSE3 J100932.2-020155": {
+    "vsx": {
+      "Name": "ROTSE3 J100932.2-020155",
+      "AUID": "000-BJQ-793",
+      "RA2000": "152.38404",
+      "Declination2000": "-2.03178",
+      "VariabilityType": "UGWZ:",
+      "MaxMag": "14.3 r",
+      "MinMag": "20.5 p",
+      "Category": "Variable",
+      "OID": "132437",
+      "Constellation": "Sex"
+    },
+    "original_refs": " 1 R.A. Downes et al., 2001, PASP 113, 764 (2006 archival version) 2005JAD....11....2D 2 Rykoff, E. and Quimby, R. 2005, Astronomer's Telegram, 423 2005ATel..423....1R 3 R.A. Downes et al., 2001, PASP 113, 764 2001PASP..113..764D ",
+    "history": " 2 Otero, Sebastian Alberto 2011-10-26 00:57 UTC PPMXL position. 1 Admin, VSX 2005-12-18 01:33 UTC Preserved original object data. ",
+    "aavso_rows": 0,
+    "aavso_dates": []
+  },
+  "MGAB-V562": {
+    "vsx": {
+      "Name": "MGAB-V562",
+      "RA2000": "7.02269",
+      "Declination2000": "60.67209",
+      "VariabilityType": "UG",
+      "MaxMag": "18.4 g",
+      "MinMag": "21.3 g",
+      "Discoverer": "Gabriel Murawski",
+      "Category": "Variable",
+      "OID": "1498911",
+      "Constellation": "Cas"
+    },
+    "original_refs": " 1 Masci, F. J.; et al., 2019, The Zwicky Transient Facility: Data Processing, Products, and Archive 2019PASP..131a8003M 2 G. Murawski, 2019 (online data) -- ",
+    "history": " 1 Admin, VSX 2019-10-16 00:15 UTC Initial database population. "
+  },
+  "CSS_J081641.0+102032": {
+    "vsx": {
+      "Name": "CSS_J081641.0+102032",
+      "RA2000": "124.17121",
+      "Declination2000": "10.34225",
+      "ProperMotionRA": "0.4000",
+      "ProperMotionDec": "-5.0000",
+      "VariabilityType": "EA",
+      "Period": "6.98052",
+      "MaxMag": "15.02 CV",
+      "MinMag": "(1.13) CV",
+      "Category": "Variable",
+      "OID": "376286",
+      "Constellation": "Cnc"
+    },
+    "original_refs": " 1 A.J. Drake, M.J. Graham, S.G. Djorgovski et al., 2014, The Catalina Surveys Periodic Variable Star Catalog 2014ApJS..213....9D ",
+    "history": " 1 Admin, VSX 2014-05-22 01:01 UTC Initial database population. "
+  },
+  "vsnet": {
+    "vsnet-alert": {
+      "reports": [],
+      "measurements": []
+    },
+    "vsnet-outburst": {
+      "reports": [
+        {
+          "subject": "[vsnet-outburst 30877] activity at a glance (Apr 24)",
+          "date": "Wed, 24 Apr 2024 08:41:21 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30878] activity at a glance (Apr 25)",
+          "date": "Thu, 25 Apr 2024 09:49:51 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30879] activity at a glance (Apr 26)",
+          "date": "Fri, 26 Apr 2024 10:09:40 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30880] activity at a glance (Apr 27)",
+          "date": "Sat, 27 Apr 2024 10:44:55 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30881] activity at a glance (Apr 28)",
+          "date": "Sun, 28 Apr 2024 10:51:03 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30883] activity at a glance (Apr 29)",
+          "date": "Mon, 29 Apr 2024 10:10:28 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30884] activity at a glance (Apr 30)",
+          "date": "Tue, 30 Apr 2024 09:32:24 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30887] activity at a glance (May 01)",
+          "date": "Wed, 01 May 2024 09:36:21 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30889] activity at a glance (May 02)",
+          "date": "Thu, 02 May 2024 09:28:16 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30891] activity at a glance (May 03)",
+          "date": "Fri, 03 May 2024 10:34:32 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30893] activity at a glance (May 04)",
+          "date": "Sat, 04 May 2024 10:19:49 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30895] activity at a glance (May 05)",
+          "date": "Sun, 05 May 2024 10:34:33 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30897] activity at a glance (May 06)",
+          "date": "Mon, 06 May 2024 09:41:16 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30899] activity at a glance (May 07)",
+          "date": "Tue, 07 May 2024 12:00:52 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30902] activity at a glance (May 08)",
+          "date": "Wed, 08 May 2024 09:44:10 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30904] activity at a glance (May 09)",
+          "date": "Thu, 09 May 2024 09:31:30 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30906] activity at a glance (May 12)",
+          "date": "Sun, 12 May 2024 09:58:11 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30907] activity at a glance (May 13)",
+          "date": "Mon, 13 May 2024 09:26:46 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30908] activity at a glance (May 14)",
+          "date": "Tue, 14 May 2024 09:53:36 +0900"
+        },
+        {
+          "subject": "[vsnet-outburst 30910] activity at a glance (May 15)",
+          "date": "Wed, 15 May 2024 09:32:34 +0900"
+        }
+      ],
+      "measurements": [
+        [
+          "20240411.7565",
+          "<17.815g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240412.7915",
+          "<18.240g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240413.7996",
+          "<18.127g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240416.2364",
+          "<17.801g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240422.2755",
+          "18.025zr",
+          "ZTF Alert DC mag"
+        ],
+        [
+          "20240423.2244",
+          "14.044g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240423.2244",
+          "14.066g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240423.2256",
+          "14.112g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240424.2789",
+          "14.329zg",
+          "ZTF Alert DC mag"
+        ],
+        [
+          "20240424.8406",
+          "14.583g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240426.2522",
+          "14.893g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240427.1441",
+          "14.991g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240428.1095",
+          "15.194g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240501.3137",
+          "15.646g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240503.8390",
+          "16.007g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240505.0384",
+          "15.863g",
+          "ASAS-SN Sky Patrol Photom. DB"
+        ],
+        [
+          "20240510.5754",
+          "16.90C",
+          "Masayuki Moriyama"
+        ],
+        [
+          "20240513.5651",
+          "<172C",
+          "Masayuki Moriyama"
+        ]
+      ]
+    },
+    "vsnet-campaign-dn": {
+      "reports": [],
+      "measurements": []
+    }
+  }
+}

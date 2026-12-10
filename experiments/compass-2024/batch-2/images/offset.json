@@ -1,0 +1,96 @@
+{
+  "g": {
+    "through_anchor": {
+      "pairs": 21,
+      "positive_minus_negative_east_north_arcsec": [
+        0.2103623676260868,
+        -0.0835200000040004
+      ],
+      "original_direction_projection_arcsec": 0.22633584805311135,
+      "direct_crosscheck": {
+        "matched_pairs": 4,
+        "original_pairs": 21,
+        "direct": {
+          "east_north_arcsec": [
+            -0.011108825801690762,
+            0.06407999999424874
+          ],
+          "training_direction_projection_arcsec": -0.033970935506253463
+        },
+        "difference": {
+          "east_north_arcsec": [
+            0.30355307284973126,
+            -0.14615999999421092
+          ],
+          "training_direction_projection_arcsec": 0.33606442355121685
+        }
+      }
+    },
+    "after_anchor": {
+      "pairs": 5,
+      "positive_minus_negative_east_north_arcsec": [
+        0.4632204021756302,
+        -0.055799999987016236
+      ],
+      "original_direction_projection_arcsec": 0.4511196852455866,
+      "direct_crosscheck": {
+        "matched_pairs": 0,
+        "original_pairs": 5
+      }
+    }
+  },
+  "r": {
+    "through_anchor": {
+      "pairs": 52,
+      "positive_minus_negative_east_north_arcsec": [
+        0.17827020427415435,
+        -0.044279999993079855
+      ],
+      "original_direction_projection_arcsec": 0.1836871909833015,
+      "direct_crosscheck": {
+        "matched_pairs": 46,
+        "original_pairs": 52,
+        "direct": {
+          "east_north_arcsec": [
+            -0.07978958202356407,
+            0.027180000010673666
+          ],
+          "training_direction_projection_arcsec": -0.0839886298221915
+        },
+        "difference": {
+          "east_north_arcsec": [
+            0.2114203510465108,
+            -0.04626000000342856
+          ],
+          "training_direction_projection_arcsec": 0.2163370333874783
+        }
+      }
+    },
+    "after_anchor": {
+      "pairs": 14,
+      "positive_minus_negative_east_north_arcsec": [
+        0.22252917682314344,
+        -0.13625999999362648
+      ],
+      "original_direction_projection_arcsec": 0.2488138359748278,
+      "direct_crosscheck": {
+        "matched_pairs": 13,
+        "original_pairs": 14,
+        "direct": {
+          "east_north_arcsec": [
+            -0.06912158261572737,
+            -0.006479999998987296
+          ],
+          "training_direction_projection_arcsec": -0.06552108608292859
+        },
+        "difference": {
+          "east_north_arcsec": [
+            0.2324036886218105,
+            -0.15479999999286065
+          ],
+          "training_direction_projection_arcsec": 0.26286643496921475
+        }
+      }
+    }
+  }
+}

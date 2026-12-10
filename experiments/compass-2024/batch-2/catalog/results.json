@@ -1,0 +1,102 @@
+{
+  "ZTF18aaaxsnp": {
+    "simbad_10arcsec": [
+      {
+        "main_id": "CRTS J081641.0+102032",
+        "otype": "EB*",
+        "ra": "124.17130144606001",
+        "dec": "10.34217839343",
+        "pmra": "-0.953",
+        "pmdec": "-3.247",
+        "separation_arcsec": 0.336
+      }
+    ],
+    "catalogs_5arcsec": {
+      "B/vsx/vsx": [
+        {
+          "_r": "0.16",
+          "OID": "376286",
+          "Name": "CSS_J081641.0+102032",
+          "RAJ2000": "124.17121",
+          "DEJ2000": "10.34225",
+          "Type": "EA",
+          "Period": "6.980520000000"
+        }
+      ],
+      "J/AJ/156/241/table4": [
+        {
+          "_r": "0.34",
+          "ATOID": "J124.1713+10.3421",
+          "RAJ2000": "124.17130",
+          "DEJ2000": "+10.34217",
+          "Class": "NSINE",
+          "fp-LSper": "3.488949",
+          "ls-Pday": "6.984585"
+        }
+      ],
+      "II/366/catv2021": [
+        {
+          "_r": "2.45",
+          "ASASSN-V": "J081641.24+102033.0",
+          "RAJ2000": "124.17183",
+          "DEJ2000": "+10.34251",
+          "Type": "EA",
+          "Per": "6.9802e+00"
+        }
+      ],
+      "I/358/vrrlyr": []
+    },
+    "tns_10arcsec_or_alias": []
+  },
+  "ZTF24aaktwky": {
+    "simbad_10arcsec": [
+      {
+        "main_id": "SDSS J100932.15-020154.5",
+        "otype": "CV*",
+        "ra": "152.38396259754",
+        "dec": "-2.03184098835",
+        "pmra": "",
+        "pmdec": "",
+        "separation_arcsec": 0.027
+      }
+    ],
+    "catalogs_5arcsec": {
+      "B/vsx/vsx": [
+        {
+          "_r": "0.32",
+          "OID": "132437",
+          "Name": "ROTSE3 J100932.2-020155",
+          "RAJ2000": "152.38403",
+          "DEJ2000": "-2.03178",
+          "Type": "UGWZ:",
+          "Period": ""
+        }
+      ],
+      "J/AJ/156/241/table4": [],
+      "II/366/catv2021": [],
+      "I/358/vrrlyr": []
+    },
+    "bts_in_box": [],
+    "tns_10arcsec_or_alias": []
+  },
+  "ZTF18abckrpd": {
+    "simbad_10arcsec": [],
+    "catalogs_5arcsec": {
+      "B/vsx/vsx": [
+        {
+          "_r": "0.16",
+          "OID": "1498911",
+          "Name": "MGAB-V562",
+          "RAJ2000": "7.02269",
+          "DEJ2000": "60.67209",
+          "Type": "UG",
+          "Period": ""
+        }
+      ],
+      "J/AJ/156/241/table4": [],
+      "II/366/catv2021": [],
+      "I/358/vrrlyr": []
+    },
+    "tns_10arcsec_or_alias": []
+  }
+}

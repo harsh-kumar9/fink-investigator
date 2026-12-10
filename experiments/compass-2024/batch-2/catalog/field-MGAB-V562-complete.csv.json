@@ -1,0 +1,5 @@
+{
+  "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=7.0227792&dec=60.6720942&radius=0.025&nDetections.gte=3&columns=%5BobjID%2CraMean%2CdecMean%2CnDetections%2CrMeanPSFMag%2CrMeanKronMag%5D&pagesize=5000",
+  "retrieved_utc": "2026-12-10T18:27:42+00:00",
+  "sha256_uncompressed": "3531cbdcacc9d8a871e8f7a3b43a63e56e0e583337708f0387c331d6c4f9e268"
+}

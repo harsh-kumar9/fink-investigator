@@ -1,0 +1,20 @@
+{
+  "cone_url": "http://asassn-lb01.ifa.hawaii.edu:9006/lookup_cone/radius0.0016666666666666668_ra124.1712104_dec10.3422042",
+  "cone_post": {
+    "catalog": "master_list",
+    "cols": [
+      "asas_sn_id",
+      "ra_deg",
+      "dec_deg",
+      "catalog_sources"
+    ],
+    "format": "arrow",
+    "download": true
+  },
+  "servers_url": "http://asassn-lb01.ifa.hawaii.edu:9006/get_block_servers",
+  "chosen_block_server": "asassn-data01.ifa.hawaii.edu",
+  "block_url": "http://asassn-data01.ifa.hawaii.edu:9006/get_block/query_hash-Y29uZWN0ci0wLjAwMTY2NjY2NjY2NjY2NjY2NjhfY29uZXJhLTEyNC4xNzEyMTA0X2NvbmVkZWMt%0AMTAuMzQyMjA0MnxjYXRhbG9nLW1hc3Rlcl9saXN0fGNvbHMtYXNhc19zbl9pZC9yYV9kZWcvZGVj%0AX2RlZy9jYXRhbG9nX3NvdXJjZXM=%0A-block_idx-0-catalog-master_list",
+  "cone_sha256": "e4cf8dd435f20d0d7a14cebbcc358d720a4ed3efb955b71dc1a6a17651853674",
+  "photometry_sha256": "f2bb59ea01213e527703fc8c226e9812c0315fd1bf8f37ca721c022385b0c172",
+  "retrieved_utc": "2026-11-26T07:07:00+00:00"
+}

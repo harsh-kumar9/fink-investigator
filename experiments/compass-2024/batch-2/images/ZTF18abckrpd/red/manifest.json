@@ -1,0 +1,90 @@
+{
+  "id": "ZTF18abckrpd",
+  "selection": "Earliest and middle usable prior dates in the alert band, plus the alert.",
+  "epochs": [
+    {
+      "date_utc": "2019-11-11",
+      "jd": 2458798.6947569,
+      "candid": "1044194752215010024",
+      "filter": 2,
+      "isdiffpos": "f",
+      "diff_mag": 19.62007,
+      "images": [
+        {
+          "kind": "Science",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=1044194752215010024&kind=Science",
+          "file": "1044194752215010024-science.png",
+          "sha256": "4d95217665990ea6584ec36ba41218f816199b5126d9a3e1e05aed519cec1fb9"
+        },
+        {
+          "kind": "Template",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=1044194752215010024&kind=Template",
+          "file": "1044194752215010024-template.png",
+          "sha256": "9c3b110802229d89a0858ef9bd816c7b4a740140d51ff012fc9245a910948c74"
+        },
+        {
+          "kind": "Difference",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=1044194752215010024&kind=Difference",
+          "file": "1044194752215010024-difference.png",
+          "sha256": "f0d5bff89350c97251017498a8a453da1966eef506a3b0e997a6febe11892770"
+        }
+      ]
+    },
+    {
+      "date_utc": "2021-11-04",
+      "jd": 2459522.8031366,
+      "candid": "1768303132215010045",
+      "filter": 2,
+      "isdiffpos": "f",
+      "diff_mag": 19.900606,
+      "images": [
+        {
+          "kind": "Science",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=1768303132215010045&kind=Science",
+          "file": "1768303132215010045-science.png",
+          "sha256": "8eda8e5b6b5f15955ed2e8f3a87c20e8685cf17ca104b2c1632d2dd32e88b7f7"
+        },
+        {
+          "kind": "Template",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=1768303132215010045&kind=Template",
+          "file": "1768303132215010045-template.png",
+          "sha256": "0eb3ca3d4bb99f568a328a0846686f0b074e2b445d634816eaca56ac73c81174"
+        },
+        {
+          "kind": "Difference",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=1768303132215010045&kind=Difference",
+          "file": "1768303132215010045-difference.png",
+          "sha256": "ed87abf0a2d1b608edf22d50a7368be056f2c8c3d8226f4603f8a2b8b8755925"
+        }
+      ]
+    },
+    {
+      "date_utc": "2024-06-27",
+      "jd": 2460488.859294,
+      "candid": "2734359292215010020",
+      "filter": 2,
+      "isdiffpos": "f",
+      "diff_mag": 19.64336,
+      "images": [
+        {
+          "kind": "Science",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=2734359292215010020&kind=Science",
+          "file": "2734359292215010020-science.png",
+          "sha256": "7c94c50d883d1e6a40cf772a738d42c8dff8e5407b83299f28af3786890502ef"
+        },
+        {
+          "kind": "Template",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=2734359292215010020&kind=Template",
+          "file": "2734359292215010020-template.png",
+          "sha256": "81233d630082af0f679df14a67a88be72a84afad1852ab5bf99ea09e204d2d78"
+        },
+        {
+          "kind": "Difference",
+          "url": "https://api.ztf.fink-portal.org/api/v1/cutouts?objectId=ZTF18abckrpd&candid=2734359292215010020&kind=Difference",
+          "file": "2734359292215010020-difference.png",
+          "sha256": "5f0ef473c10f72d00903c791ba01621a243e7ceadf69367a39f8484080ec79a3"
+        }
+      ]
+    }
+  ]
+}

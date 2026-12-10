@@ -1,0 +1,5 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=417309300009349&ID=417309300009279&ID=417309300002806&ID=417309300002823&ID=417309300002844&COLLECTION=ztf_dr24&FORMAT=csv&BAD_CATFLAGS_MASK=65535",
+  "sha256_uncompressed": "18381a72bf119a3ef30809158cba3c2ffa51e50c06e487099b0b3d2381abecd7",
+  "retrieved_utc": "2026-12-10T18:45:19+00:00"
+}

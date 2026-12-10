@@ -1,0 +1,116 @@
+{
+  "w1_mjd_range": [
+    60432.84061975,
+    60433.93114248
+  ],
+  "rows": 9123,
+  "event_rows": 461,
+  "earlier_rows": 8662,
+  "earlier_field_scans": 261,
+  "event_field_scans": 12,
+  "event_source_ids": [
+    "61443r116-001282",
+    "61447r115-001196",
+    "61455r115-001452",
+    "61455r116-001221",
+    "61457r091-001345",
+    "61459r115-001288",
+    "61463r023-001465",
+    "61465r028-001286",
+    "61469r091-001263",
+    "61473r092-001000",
+    "61477r091-000965"
+  ],
+  "event_w1": {
+    "frames": 11,
+    "scans": 10,
+    "median_mag": 15.474,
+    "scan_mags": {
+      "61443r": 15.614,
+      "61447r": 15.449,
+      "61455r": 15.507,
+      "61457r": 15.569,
+      "61459r": 15.398,
+      "61463r": 15.491,
+      "61465r": 15.525,
+      "61469r": 15.457,
+      "61473r": 15.324,
+      "61477r": 15.372
+    },
+    "median_separation": 0.7731199550542053
+  },
+  "event_w2": {
+    "frames": 0,
+    "scans": 0,
+    "median_mag": null,
+    "scan_mags": {},
+    "median_separation": null
+  },
+  "earlier_w1": {
+    "frames": 0,
+    "scans": 0,
+    "median_mag": null,
+    "scan_mags": {},
+    "median_separation": null
+  },
+  "earlier_w2": {
+    "frames": 0,
+    "scans": 0,
+    "median_mag": null,
+    "scan_mags": {},
+    "median_separation": null
+  },
+  "strict_event_w1": {
+    "frames": 9,
+    "scans": 9,
+    "median_mag": 15.449,
+    "scan_mags": {
+      "61443r": 15.614,
+      "61447r": 15.449,
+      "61455r": 15.41,
+      "61457r": 15.569,
+      "61459r": 15.398,
+      "61463r": 15.491,
+      "61469r": 15.457,
+      "61473r": 15.324,
+      "61477r": 15.372
+    },
+    "median_separation": 0.6131709426085011
+  },
+  "offset_positions": 376,
+  "as_many_scans": [
+    [
+      -70,
+      -50,
+      11,
+      237
+    ]
+  ],
+  "as_many_with_no_earlier_match": 0,
+  "optical_controls": {
+    "417109300001774": {
+      "distance": 72.8376564462196,
+      "event_scans": 12,
+      "earlier_scans": 239,
+      "event_median": 14.11225,
+      "earlier_median": 14.128,
+      "change_mag": -0.015750000000000597
+    },
+    "417109300001783": {
+      "distance": 83.19719694642487,
+      "event_scans": 12,
+      "earlier_scans": 234,
+      "event_median": 14.73925,
+      "earlier_median": 14.6725,
+      "change_mag": 0.06675000000000075
+    },
+    "417109300001804": {
+      "distance": 85.45305154277165,
+      "event_scans": 11,
+      "earlier_scans": 237,
+      "event_median": 14.297,
+      "earlier_median": 14.302,
+      "change_mag": -0.004999999999999005
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "method": "service",
+  "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2024/0422/212546/ztf_20240422212546_000417_zg_c09_o_q3_sciimg.fits?center=152.3839616%2C-2.0318335&size=225arcsec&gzip=false",
+  "requested": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2024/0422/212546/ztf_20240422212546_000417_zg_c09_o_q3_sciimg.fits?center=152.3839616%2C-2.0318335&size=225arcsec&gzip=false",
+  "sha256": "995bf62d741bad0882d0af70888f7ac142eee9df193a66e57b3b2966482510a8",
+  "attempts_before_success": [],
+  "archived_utc": "2026-12-10T18:32:46+00:00"
+}

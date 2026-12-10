@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "history.json.gz": {
+      "url": "https://api.ztf.fink-portal.org/api/v1/objects",
+      "params": {
+        "objectId": "ZTF18abckrpd",
+        "columns": "i:objectId,i:candid,i:ra,i:dec,i:jd,i:drb,i:fid,i:magpsf,i:sigmapsf,i:isdiffpos,d:cdsxmatch,d:tns,i:field,i:rcid,i:jdstartref,i:jdendref",
+        "output-format": "json"
+      },
+      "method": "POST",
+      "retrieved_utc": "2026-11-26T07:08:30+00:00",
+      "sha256_uncompressed": "c4d372db1294e1cb9b1fe50d6c73ac0115edd7650146590bbb4f61c46e2050ad"
+    }
+  }
+}

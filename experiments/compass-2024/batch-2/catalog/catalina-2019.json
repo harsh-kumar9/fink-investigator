@@ -1,0 +1,23 @@
+{
+  "retrieved_utc": "2026-12-10T18:32:41.531647+00:00",
+  "tables": [
+    {
+      "url": "https://content.cld.iop.org/journals/0067-0049/242/1/6/revision1/apjsab13b8t1_mrt.txt",
+      "sha256_response": "f838d18837df33db69616cb30fea88ad5f76b4647aa9e92ba1f075de6a5df095",
+      "rows": 2281,
+      "matches": []
+    },
+    {
+      "url": "https://content.cld.iop.org/journals/0067-0049/242/1/6/revision1/apjsab13b8t2_mrt.txt",
+      "sha256_response": "f118848bf57e728bc82ec92a0b3a0f2b2423b94352217d25cfd8c3fc43c8c0b5",
+      "rows": 2281,
+      "matches": []
+    },
+    {
+      "url": "https://content.cld.iop.org/journals/0067-0049/242/1/6/revision1/apjsab13b8t3_mrt.txt",
+      "sha256_response": "3e36599c8e9786e5eb11e8d7f971c18ff2ab70255804f11602062fd9504f17e0",
+      "rows": 1540,
+      "matches": []
+    }
+  ]
+}

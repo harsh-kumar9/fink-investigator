@@ -1,0 +1,5 @@
+{
+  "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=152.3839616&dec=-2.0318335&radius=0.002777777777777778&columns=%5BobjID%2CraMean%2CdecMean%2CnDetections%2CgMeanPSFMag%2CrMeanPSFMag%2CiMeanPSFMag%2CzMeanPSFMag%2CyMeanPSFMag%5D&pagesize=1000",
+  "sha256_uncompressed": "d4fa96e7d9ba54cf76e9f10329b46834b59883eb731b59ae65a20346f8e6f314",
+  "retrieved_utc": "2026-11-26T07:05:03+00:00"
+}

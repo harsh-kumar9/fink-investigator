@@ -19,13 +19,13 @@ from analyze import compass_direct, previous, pilot
 NAMES = ["ZTF17aaaoxxi", "ZTF18abcckqd"]
 
 
-def load(name):
+def load(name, batch=BATCH):
     case = next(
         r
-        for r in json.loads((BATCH / "results/ledger.json").read_text())["objects"]
+        for r in json.loads((batch / "results/ledger.json").read_text())["objects"]
         if r["id"] == name
     )
-    _, rows, _ = compass_direct.direct_data(case, BATCH / "direct" / name)
+    _, rows, _ = compass_direct.direct_data(case, batch / "direct" / name)
     return (
         case,
         previous.nightly(rows, case["jd"] + 1e-7),
@@ -82,8 +82,8 @@ def episodes(pre):
     return {"faint_q80": levels, "groups": out}
 
 
-def run(name):
-    case, pre, full = load(name)
+def run(name, batch=BATCH):
+    case, pre, full = load(name, batch)
     anchor = date.fromisoformat(case["date"])
     result = {
         "anchor": str(anchor),

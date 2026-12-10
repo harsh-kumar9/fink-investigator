@@ -1,0 +1,1673 @@
+{
+  "raw_3x3_0.35": {
+    "n": 7,
+    "sectors_used": [
+      7,
+      45,
+      46,
+      61
+    ],
+    "median_phase": 0.5018619,
+    "median_delay_minutes": 18.7291,
+    "range_minutes": [
+      -108.7929,
+      48.5933
+    ],
+    "median_abs_deviation_minutes": 29.8642,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      -24.8722,
+      29.1398
+    ],
+    "per_sector_median_minutes": {
+      "7": 20.1673,
+      "45": 29.1398,
+      "46": -66.8325,
+      "61": 15.6282
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "measured",
+        "left_bjd": 2458493.9210851,
+        "right_bjd": 2458500.9065412,
+        "secondary": {
+          "bjd_tdb": 2458497.4268195,
+          "duration_days": 0.9477757,
+          "depth_fraction": 0.1746608
+        },
+        "delay_minutes": 18.72914,
+        "secondary_phase": 0.50186192
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "measured",
+        "left_bjd": 2458507.886697,
+        "right_bjd": 2458514.8643176,
+        "secondary": {
+          "bjd_tdb": 2458511.3905111,
+          "duration_days": 0.8906952,
+          "depth_fraction": 0.1783817
+        },
+        "delay_minutes": 21.60547,
+        "secondary_phase": 0.50215027
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "measured",
+        "left_bjd": 2459527.1119694,
+        "right_bjd": 2459534.091508,
+        "secondary": {
+          "bjd_tdb": 2459530.6219747,
+          "duration_days": 0.9795208,
+          "depth_fraction": 0.1664746
+        },
+        "delay_minutes": 29.13984,
+        "secondary_phase": 0.50289933
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0343379,
+        "right_bjd": 2459562.0185277,
+        "secondary": {
+          "bjd_tdb": 2459558.4508822,
+          "duration_days": 0.8043521,
+          "depth_fraction": 0.1791041
+        },
+        "delay_minutes": -108.79286,
+        "secondary_phase": 0.48918263
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459568.9915123,
+        "right_bjd": 2459575.982727,
+        "secondary": {
+          "bjd_tdb": 2459572.4698473,
+          "duration_days": 0.7664551,
+          "depth_fraction": 0.1801946
+        },
+        "delay_minutes": -24.87218,
+        "secondary_phase": 0.49752942
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.9083472,
+        "right_bjd": 2459973.8958278,
+        "secondary": {
+          "bjd_tdb": 2459970.390048,
+          "duration_days": 0.824624,
+          "depth_fraction": 0.1612908
+        },
+        "delay_minutes": -17.33688,
+        "secondary_phase": 0.49827699
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8958278,
+        "right_bjd": 2459980.8749753,
+        "secondary": {
+          "bjd_tdb": 2459977.4191469,
+          "duration_days": 0.7541029,
+          "depth_fraction": 0.1588679
+        },
+        "delay_minutes": 48.5933,
+        "secondary_phase": 0.50483517
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "raw_3x3_0.5": {
+    "n": 7,
+    "sectors_used": [
+      7,
+      45,
+      46,
+      61
+    ],
+    "median_phase": 0.5007012,
+    "median_delay_minutes": 7.0494,
+    "range_minutes": [
+      -46.0803,
+      29.8344
+    ],
+    "median_abs_deviation_minutes": 4.5513,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      2.498,
+      17.5227
+    ],
+    "per_sector_median_minutes": {
+      "7": 5.9226,
+      "45": 17.5227,
+      "46": -21.7911,
+      "61": 19.652
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "measured",
+        "left_bjd": 2458493.9249222,
+        "right_bjd": 2458500.9035384,
+        "secondary": {
+          "bjd_tdb": 2458497.4175608,
+          "duration_days": 0.6897298,
+          "depth_fraction": 0.1746659
+        },
+        "delay_minutes": 4.79592,
+        "secondary_phase": 0.50047724
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "measured",
+        "left_bjd": 2458507.8850257,
+        "right_bjd": 2458514.8659953,
+        "secondary": {
+          "bjd_tdb": 2458511.3804059,
+          "duration_days": 0.6433476,
+          "depth_fraction": 0.1783817
+        },
+        "delay_minutes": 7.04938,
+        "secondary_phase": 0.50070125
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "measured",
+        "left_bjd": 2459527.1074428,
+        "right_bjd": 2459534.0864973,
+        "secondary": {
+          "bjd_tdb": 2459530.6091386,
+          "duration_days": 0.6654184,
+          "depth_fraction": 0.1669476
+        },
+        "delay_minutes": 17.52271,
+        "secondary_phase": 0.50174358
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0291922,
+        "right_bjd": 2459562.0166542,
+        "secondary": {
+          "bjd_tdb": 2459558.490923,
+          "duration_days": 0.6232887,
+          "depth_fraction": 0.1793198
+        },
+        "delay_minutes": -46.08029,
+        "secondary_phase": 0.49542034
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459568.9972929,
+        "right_bjd": 2459575.9781068,
+        "secondary": {
+          "bjd_tdb": 2459572.4894346,
+          "duration_days": 0.6677459,
+          "depth_fraction": 0.1801946
+        },
+        "delay_minutes": 2.49804,
+        "secondary_phase": 0.5002485
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.9085293,
+        "right_bjd": 2459973.8907927,
+        "secondary": {
+          "bjd_tdb": 2459970.4062372,
+          "duration_days": 0.6394375,
+          "depth_fraction": 0.1603514
+        },
+        "delay_minutes": 9.46973,
+        "secondary_phase": 0.50094184
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8907927,
+        "right_bjd": 2459980.8804067,
+        "secondary": {
+          "bjd_tdb": 2459977.406318,
+          "duration_days": 0.6542051,
+          "depth_fraction": 0.1588679
+        },
+        "delay_minutes": 29.83435,
+        "secondary_phase": 0.50296416
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "raw_3x3_0.65": {
+    "n": 7,
+    "sectors_used": [
+      7,
+      45,
+      46,
+      61
+    ],
+    "median_phase": 0.4996899,
+    "median_delay_minutes": -3.1171,
+    "range_minutes": [
+      -15.5541,
+      20.0192
+    ],
+    "median_abs_deviation_minutes": 11.6922,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      -15.5541,
+      3.4537
+    ],
+    "per_sector_median_minutes": {
+      "7": -8.6411,
+      "45": -15.5541,
+      "46": 2.605,
+      "61": 3.4537
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "measured",
+        "left_bjd": 2458493.9229513,
+        "right_bjd": 2458500.9096486,
+        "secondary": {
+          "bjd_tdb": 2458497.4062596,
+          "duration_days": 0.5812517,
+          "depth_fraction": 0.1745845
+        },
+        "delay_minutes": -14.4581,
+        "secondary_phase": 0.49856293
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "measured",
+        "left_bjd": 2458507.8834531,
+        "right_bjd": 2458514.8631382,
+        "secondary": {
+          "bjd_tdb": 2458511.3713345,
+          "duration_days": 0.565293,
+          "depth_fraction": 0.1791685
+        },
+        "delay_minutes": -2.82406,
+        "secondary_phase": 0.49971902
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "measured",
+        "left_bjd": 2459527.1065503,
+        "right_bjd": 2459534.0930658,
+        "secondary": {
+          "bjd_tdb": 2459530.5890066,
+          "duration_days": 0.5347812,
+          "depth_fraction": 0.1666052
+        },
+        "delay_minutes": -15.55409,
+        "secondary_phase": 0.49845396
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0375913,
+        "right_bjd": 2459562.0191766,
+        "secondary": {
+          "bjd_tdb": 2459558.5180997,
+          "duration_days": 0.5382795,
+          "depth_fraction": 0.1785987
+        },
+        "delay_minutes": -14.80932,
+        "secondary_phase": 0.49852695
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459568.9907036,
+        "right_bjd": 2459575.9821351,
+        "secondary": {
+          "bjd_tdb": 2459572.5003216,
+          "duration_days": 0.5453414,
+          "depth_fraction": 0.178991
+        },
+        "delay_minutes": 20.01924,
+        "secondary_phase": 0.50198847
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.912868,
+        "right_bjd": 2459973.8924516,
+        "secondary": {
+          "bjd_tdb": 2459970.4096212,
+          "duration_days": 0.5704207,
+          "depth_fraction": 0.1612908
+        },
+        "delay_minutes": 10.02442,
+        "secondary_phase": 0.50099739
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8924516,
+        "right_bjd": 2459980.8719617,
+        "secondary": {
+          "bjd_tdb": 2459977.380042,
+          "duration_days": 0.5796172,
+          "depth_fraction": 0.1577134
+        },
+        "delay_minutes": -3.1171,
+        "secondary_phase": 0.49968986
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "raw_1x1_0.35": {
+    "n": 7,
+    "sectors_used": [
+      7,
+      45,
+      46,
+      61
+    ],
+    "median_phase": 0.4997184,
+    "median_delay_minutes": -2.8272,
+    "range_minutes": [
+      -58.2585,
+      27.1031
+    ],
+    "median_abs_deviation_minutes": 9.2246,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      -3.9743,
+      27.1031
+    ],
+    "per_sector_median_minutes": {
+      "7": 5.6401,
+      "45": 27.1031,
+      "46": -26.9681,
+      "61": -3.9743
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "measured",
+        "left_bjd": 2458493.9239451,
+        "right_bjd": 2458500.9047757,
+        "secondary": {
+          "bjd_tdb": 2458497.4059911,
+          "duration_days": 0.8001209,
+          "depth_fraction": 0.1647832
+        },
+        "delay_minutes": -12.05179,
+        "secondary_phase": 0.4988011
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "measured",
+        "left_bjd": 2458507.8824519,
+        "right_bjd": 2458514.8657877,
+        "secondary": {
+          "bjd_tdb": 2458511.3903225,
+          "duration_days": 0.9231706,
+          "depth_fraction": 0.1709629
+        },
+        "delay_minutes": 23.33189,
+        "secondary_phase": 0.50232019
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "measured",
+        "left_bjd": 2459527.115436,
+        "right_bjd": 2459534.084066,
+        "secondary": {
+          "bjd_tdb": 2459530.6185726,
+          "duration_days": 0.8650347,
+          "depth_fraction": 0.163162
+        },
+        "delay_minutes": 27.1031,
+        "secondary_phase": 0.5027009
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0334985,
+        "right_bjd": 2459562.0164087,
+        "secondary": {
+          "bjd_tdb": 2459558.4844963,
+          "duration_days": 0.837111,
+          "depth_fraction": 0.1663915
+        },
+        "delay_minutes": -58.25851,
+        "secondary_phase": 0.49420624
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459568.9911073,
+        "right_bjd": 2459575.9805121,
+        "secondary": {
+          "bjd_tdb": 2459572.4888113,
+          "duration_days": 0.8285765,
+          "depth_fraction": 0.1682376
+        },
+        "delay_minutes": 4.3223,
+        "secondary_phase": 0.50042945
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.9139898,
+        "right_bjd": 2459973.8970389,
+        "secondary": {
+          "bjd_tdb": 2459970.4019579,
+          "duration_days": 0.7893789,
+          "depth_fraction": 0.1588966
+        },
+        "delay_minutes": -5.12129,
+        "secondary_phase": 0.4994907
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8970389,
+        "right_bjd": 2459980.8699072,
+        "secondary": {
+          "bjd_tdb": 2459977.3815097,
+          "duration_days": 0.7507901,
+          "depth_fraction": 0.153716
+        },
+        "delay_minutes": -2.82722,
+        "secondary_phase": 0.49971843
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "raw_1x1_0.5": {
+    "n": 7,
+    "sectors_used": [
+      7,
+      45,
+      46,
+      61
+    ],
+    "median_phase": 0.5002796,
+    "median_delay_minutes": 2.8111,
+    "range_minutes": [
+      -17.8277,
+      33.167
+    ],
+    "median_abs_deviation_minutes": 5.4951,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      -2.684,
+      12.9105
+    ],
+    "per_sector_median_minutes": {
+      "7": 10.9076,
+      "45": 0.3136,
+      "46": -10.2559,
+      "61": 19.992
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "measured",
+        "left_bjd": 2458493.9238789,
+        "right_bjd": 2458500.9045776,
+        "secondary": {
+          "bjd_tdb": 2458497.4161804,
+          "duration_days": 0.6853734,
+          "depth_fraction": 0.1647832
+        },
+        "delay_minutes": 2.8111,
+        "secondary_phase": 0.50027965
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "measured",
+        "left_bjd": 2458507.8836138,
+        "right_bjd": 2458514.8669733,
+        "secondary": {
+          "bjd_tdb": 2458511.3884909,
+          "duration_days": 0.6735517,
+          "depth_fraction": 0.1709629
+        },
+        "delay_minutes": 19.00418,
+        "secondary_phase": 0.50188983
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "measured",
+        "left_bjd": 2459527.1080349,
+        "right_bjd": 2459534.091945,
+        "secondary": {
+          "bjd_tdb": 2459530.6002077,
+          "duration_days": 0.71629,
+          "depth_fraction": 0.163162
+        },
+        "delay_minutes": 0.31356,
+        "secondary_phase": 0.50003118
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0325847,
+        "right_bjd": 2459562.0177856,
+        "secondary": {
+          "bjd_tdb": 2459558.5128048,
+          "duration_days": 0.6680421,
+          "depth_fraction": 0.1666278
+        },
+        "delay_minutes": -17.8277,
+        "secondary_phase": 0.49822763
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459568.9971536,
+        "right_bjd": 2459575.9801212,
+        "secondary": {
+          "bjd_tdb": 2459572.4867735,
+          "duration_days": 0.7146611,
+          "depth_fraction": 0.1701795
+        },
+        "delay_minutes": -2.68402,
+        "secondary_phase": 0.49973308
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.9112015,
+        "right_bjd": 2459973.8923264,
+        "secondary": {
+          "bjd_tdb": 2459970.4064979,
+          "duration_days": 0.6491542,
+          "depth_fraction": 0.1590387
+        },
+        "delay_minutes": 6.81689,
+        "secondary_phase": 0.50067811
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8923264,
+        "right_bjd": 2459980.8769793,
+        "secondary": {
+          "bjd_tdb": 2459977.4076855,
+          "duration_days": 0.6714007,
+          "depth_fraction": 0.152243
+        },
+        "delay_minutes": 33.16702,
+        "secondary_phase": 0.50329761
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "raw_1x1_0.65": {
+    "n": 7,
+    "sectors_used": [
+      7,
+      45,
+      46,
+      61
+    ],
+    "median_phase": 0.5002533,
+    "median_delay_minutes": 2.5472,
+    "range_minutes": [
+      -17.1585,
+      28.7726
+    ],
+    "median_abs_deviation_minutes": 6.7909,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      -0.8482,
+      28.7726
+    ],
+    "per_sector_median_minutes": {
+      "7": -7.3056,
+      "45": 28.7726,
+      "46": 2.1169,
+      "61": 3.2798
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "measured",
+        "left_bjd": 2458493.9243729,
+        "right_bjd": 2458500.9066423,
+        "secondary": {
+          "bjd_tdb": 2458497.403592,
+          "duration_days": 0.571197,
+          "depth_fraction": 0.1640635
+        },
+        "delay_minutes": -17.15846,
+        "secondary_phase": 0.49829345
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "measured",
+        "left_bjd": 2458507.8830372,
+        "right_bjd": 2458514.86719,
+        "secondary": {
+          "bjd_tdb": 2458511.3768825,
+          "duration_days": 0.5695924,
+          "depth_fraction": 0.1709629
+        },
+        "delay_minutes": 2.54722,
+        "secondary_phase": 0.50025327
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "measured",
+        "left_bjd": 2459527.1090983,
+        "right_bjd": 2459534.0955348,
+        "secondary": {
+          "bjd_tdb": 2459530.6222975,
+          "duration_days": 0.5533219,
+          "depth_fraction": 0.1611799
+        },
+        "delay_minutes": 28.77257,
+        "secondary_phase": 0.50285996
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0327778,
+        "right_bjd": 2459562.0175942,
+        "secondary": {
+          "bjd_tdb": 2459558.5271117,
+          "duration_days": 0.5230642,
+          "depth_fraction": 0.1666278
+        },
+        "delay_minutes": 2.77301,
+        "secondary_phase": 0.5002757
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459568.9897242,
+        "right_bjd": 2459575.9764381,
+        "secondary": {
+          "bjd_tdb": 2459572.4840956,
+          "duration_days": 0.5827729,
+          "depth_fraction": 0.1684177
+        },
+        "delay_minutes": 1.46081,
+        "secondary_phase": 0.5001452
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.9158913,
+        "right_bjd": 2459973.8930511,
+        "secondary": {
+          "bjd_tdb": 2459970.4015242,
+          "duration_days": 0.5294547,
+          "depth_fraction": 0.1591749
+        },
+        "delay_minutes": -4.24368,
+        "secondary_phase": 0.49957762
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8930511,
+        "right_bjd": 2459980.8733249,
+        "secondary": {
+          "bjd_tdb": 2459977.3906903,
+          "duration_days": 0.5529874,
+          "depth_fraction": 0.1522707
+        },
+        "delay_minutes": 10.80331,
+        "secondary_phase": 0.50107479
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "corrected_3x3_0.35": {
+    "n": 4,
+    "sectors_used": [
+      46,
+      61
+    ],
+    "median_phase": 0.5047366,
+    "median_delay_minutes": 47.2247,
+    "range_minutes": [
+      11.9034,
+      179.4892
+    ],
+    "median_abs_deviation_minutes": 18.5645,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      28.6602,
+      114.2608
+    ],
+    "per_sector_median_minutes": {
+      "46": 114.2608,
+      "61": 28.6602
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.053237,
+        "right_bjd": 2459562.013251,
+        "secondary": {
+          "bjd_tdb": 2459558.6578893,
+          "duration_days": 0.3071055,
+          "depth_fraction": 0.1534864
+        },
+        "delay_minutes": 179.48923,
+        "secondary_phase": 0.51790877
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459569.019909,
+        "right_bjd": 2459575.9775314,
+        "secondary": {
+          "bjd_tdb": 2459572.5327705,
+          "duration_days": 0.6292099,
+          "depth_fraction": 0.1403949
+        },
+        "delay_minutes": 49.03243,
+        "secondary_phase": 0.50489396
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.9129851,
+        "right_bjd": 2459973.906415,
+        "secondary": {
+          "bjd_tdb": 2459970.4179663,
+          "duration_days": 0.6845516,
+          "depth_fraction": 0.1368911
+        },
+        "delay_minutes": 11.9034,
+        "secondary_phase": 0.501182
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.906415,
+        "right_bjd": 2459980.7939876,
+        "secondary": {
+          "bjd_tdb": 2459977.3817409,
+          "duration_days": 0.8014135,
+          "depth_fraction": 0.1569441
+        },
+        "delay_minutes": 45.41702,
+        "secondary_phase": 0.5045792
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "corrected_3x3_0.5": {
+    "n": 4,
+    "sectors_used": [
+      46,
+      61
+    ],
+    "median_phase": 0.5012403,
+    "median_delay_minutes": 12.5012,
+    "range_minutes": [
+      -106.7115,
+      136.208
+    ],
+    "median_abs_deviation_minutes": 72.8658,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      12.5012,
+      14.7483
+    ],
+    "per_sector_median_minutes": {
+      "46": 12.5012,
+      "61": 14.7483
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0223475,
+        "right_bjd": 2459562.0082671,
+        "secondary": {
+          "bjd_tdb": 2459558.5424046,
+          "duration_days": 0.1081711,
+          "depth_fraction": 0.1590908
+        },
+        "delay_minutes": 39.02011,
+        "secondary_phase": 0.50387885
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459569.0114266,
+        "right_bjd": 2459575.9736838,
+        "secondary": {
+          "bjd_tdb": 2459572.4828207,
+          "duration_days": 0.5136046,
+          "depth_fraction": 0.1491747
+        },
+        "delay_minutes": -14.01768,
+        "secondary_phase": 0.49860182
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.914585,
+        "right_bjd": 2459973.8994552,
+        "secondary": {
+          "bjd_tdb": 2459970.501609,
+          "duration_days": 0.4849509,
+          "depth_fraction": 0.1378254
+        },
+        "delay_minutes": 136.20802,
+        "secondary_phase": 0.51354197
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8994552,
+        "right_bjd": 2459980.7979436,
+        "secondary": {
+          "bjd_tdb": 2459977.2745942,
+          "duration_days": 0.5653573,
+          "depth_fraction": 0.1540739
+        },
+        "delay_minutes": -106.71149,
+        "secondary_phase": 0.48925776
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  },
+  "corrected_3x3_0.65": {
+    "n": 4,
+    "sectors_used": [
+      46,
+      61
+    ],
+    "median_phase": 0.4959047,
+    "median_delay_minutes": -41.113,
+    "range_minutes": [
+      -49.5574,
+      37.1571
+    ],
+    "median_abs_deviation_minutes": 8.0462,
+    "sector_bootstrap_median_p025_p975_minutes": [
+      -49.1592,
+      1.8461
+    ],
+    "per_sector_median_minutes": {
+      "46": 1.8461,
+      "61": -49.1592
+    },
+    "pairs": [
+      {
+        "sector": 7,
+        "starting_cycle": 70,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 71,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 7,
+        "starting_cycle": 72,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 175,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 176,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 177,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 34,
+        "starting_cycle": 178,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 214,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 215,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 216,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 44,
+        "starting_cycle": 217,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 218,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 219,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 45,
+        "starting_cycle": 220,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 222,
+        "status": "measured",
+        "left_bjd": 2459555.0224923,
+        "right_bjd": 2459562.0397392,
+        "secondary": {
+          "bjd_tdb": 2459558.5569193,
+          "duration_days": 0.0769909,
+          "depth_fraction": 0.1526644
+        },
+        "delay_minutes": 37.15711,
+        "secondary_phase": 0.50367716
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 223,
+        "status": "insufficient secondary coverage, contrast or crossings"
+      },
+      {
+        "sector": 46,
+        "starting_cycle": 224,
+        "status": "measured",
+        "left_bjd": 2459569.0394556,
+        "right_bjd": 2459575.9820345,
+        "secondary": {
+          "bjd_tdb": 2459572.4875055,
+          "duration_days": 0.499248,
+          "depth_fraction": 0.1285223
+        },
+        "delay_minutes": -33.46495,
+        "secondary_phase": 0.49665261
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 280,
+        "status": "incomplete primary pair"
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 281,
+        "status": "measured",
+        "left_bjd": 2459966.8956272,
+        "right_bjd": 2459973.8872648,
+        "secondary": {
+          "bjd_tdb": 2459970.3575842,
+          "duration_days": 0.1844052,
+          "depth_fraction": 0.137673
+        },
+        "delay_minutes": -48.76099,
+        "secondary_phase": 0.49515681
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 282,
+        "status": "measured",
+        "left_bjd": 2459973.8872648,
+        "right_bjd": 2459980.8077679,
+        "secondary": {
+          "bjd_tdb": 2459977.3131015,
+          "duration_days": 0.48493,
+          "depth_fraction": 0.1569269
+        },
+        "delay_minutes": -49.55738,
+        "secondary_phase": 0.49502712
+      },
+      {
+        "sector": 61,
+        "starting_cycle": 283,
+        "status": "incomplete primary pair"
+      }
+    ]
+  }
+}

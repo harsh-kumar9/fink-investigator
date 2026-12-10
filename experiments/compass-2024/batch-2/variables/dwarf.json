@@ -1,0 +1,1314 @@
+{
+  "faint_q80": {
+    "g": 20.5410404,
+    "r": 20.0849644
+  },
+  "lag_windows_days": [
+    [
+      8,
+      12
+    ],
+    [
+      17,
+      23
+    ],
+    [
+      28,
+      32
+    ]
+  ],
+  "lags": {
+    "g": {
+      "2018": {
+        "nights": 81,
+        "anchors": 33,
+        "delta_mjy": [
+          0.050059,
+          0.050758,
+          0.04912
+        ],
+        "middle_lower": false
+      },
+      "2019": {
+        "nights": 58,
+        "anchors": 13,
+        "delta_mjy": [
+          0.056576,
+          0.046404,
+          0.031025
+        ],
+        "middle_lower": false
+      },
+      "2020": {
+        "nights": 47,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      },
+      "2021": {
+        "nights": 31,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      },
+      "2022": {
+        "nights": 31,
+        "anchors": 4,
+        "delta_mjy": [
+          0.03063,
+          0.10167,
+          0.012402
+        ],
+        "middle_lower": false
+      },
+      "2023": {
+        "nights": 45,
+        "anchors": 16,
+        "delta_mjy": [
+          0.039406,
+          0.02367,
+          0.029121
+        ],
+        "middle_lower": true
+      },
+      "2024": {
+        "nights": 3,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      }
+    },
+    "r": {
+      "2018": {
+        "nights": 131,
+        "anchors": 90,
+        "delta_mjy": [
+          0.056142,
+          0.048149,
+          0.049583
+        ],
+        "middle_lower": true
+      },
+      "2019": {
+        "nights": 99,
+        "anchors": 57,
+        "delta_mjy": [
+          0.069674,
+          0.028055,
+          0.050509
+        ],
+        "middle_lower": true
+      },
+      "2020": {
+        "nights": 75,
+        "anchors": 37,
+        "delta_mjy": [
+          0.10303,
+          0.118293,
+          0.048931
+        ],
+        "middle_lower": false
+      },
+      "2021": {
+        "nights": 57,
+        "anchors": 23,
+        "delta_mjy": [
+          0.095098,
+          0.08608,
+          0.082499
+        ],
+        "middle_lower": false
+      },
+      "2022": {
+        "nights": 51,
+        "anchors": 24,
+        "delta_mjy": [
+          0.066406,
+          0.060432,
+          0.043861
+        ],
+        "middle_lower": false
+      },
+      "2023": {
+        "nights": 57,
+        "anchors": 33,
+        "delta_mjy": [
+          0.068133,
+          0.030169,
+          0.083365
+        ],
+        "middle_lower": true
+      },
+      "2024": {
+        "nights": 9,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      }
+    },
+    "asas": {
+      "2019": {
+        "nights": 94,
+        "anchors": 45,
+        "delta_mjy": [
+          0.142058,
+          0.166011,
+          0.126939
+        ],
+        "middle_lower": false
+      },
+      "2020": {
+        "nights": 76,
+        "anchors": 52,
+        "delta_mjy": [
+          0.091642,
+          0.099411,
+          0.102395
+        ],
+        "middle_lower": false
+      },
+      "2021": {
+        "nights": 80,
+        "anchors": 49,
+        "delta_mjy": [
+          0.081408,
+          0.120423,
+          0.108237
+        ],
+        "middle_lower": false
+      },
+      "2022": {
+        "nights": 88,
+        "anchors": 48,
+        "delta_mjy": [
+          0.112143,
+          0.116829,
+          0.070206
+        ],
+        "middle_lower": false
+      },
+      "2023": {
+        "nights": 80,
+        "anchors": 53,
+        "delta_mjy": [
+          0.095606,
+          0.102386,
+          0.099409
+        ],
+        "middle_lower": false
+      },
+      "2024": {
+        "nights": 13,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      }
+    }
+  },
+  "durations": {
+    "primary": {
+      "short": 0,
+      "long": 6,
+      "all_groups": 48,
+      "selected": [
+        {
+          "dates": [
+            "2018-09-18",
+            "2018-09-19",
+            "2018-09-21",
+            "2018-09-22",
+            "2018-09-23",
+            "2018-09-24",
+            "2018-09-25",
+            "2018-09-26",
+            "2018-09-27",
+            "2018-09-28"
+          ],
+          "bright_bands": [
+            "r",
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "r"
+          ],
+          "first": "2018-09-18",
+          "last": "2018-09-28",
+          "previous_faint": "2018-09-17",
+          "next_faint": "2018-10-06",
+          "lower_days": 10,
+          "upper_days": 19,
+          "kind": "long",
+          "external": {
+            "bright_dates": {},
+            "bracket_dates": {},
+            "bright_minus_bracket_mjy": null
+          }
+        },
+        {
+          "dates": [
+            "2019-11-13",
+            "2019-11-14",
+            "2019-11-16",
+            "2019-11-17",
+            "2019-11-18",
+            "2019-11-19",
+            "2019-11-24"
+          ],
+          "bright_bands": [
+            "r",
+            "gr",
+            "r",
+            "gr",
+            "gr",
+            "r",
+            "r"
+          ],
+          "first": "2019-11-13",
+          "last": "2019-11-24",
+          "previous_faint": "2019-11-11",
+          "next_faint": "2019-12-02",
+          "lower_days": 11,
+          "upper_days": 21,
+          "kind": "long",
+          "external": {
+            "bright_dates": {
+              "2019-11-14": {
+                "flux": -0.04100423639407544
+              },
+              "2019-11-15": {
+                "flux": 0.44619560491401555
+              },
+              "2019-11-16": {
+                "flux": 0.2984789123285893
+              },
+              "2019-11-17": {
+                "flux": 0.2928619690501796
+              },
+              "2019-11-18": {
+                "flux": 0.09834090130094905
+              },
+              "2019-11-19": {
+                "flux": 0.3133654461275276
+              },
+              "2019-11-23": {
+                "flux": 0.27003881418760256
+              },
+              "2019-11-25": {
+                "flux": 0.3351688682220828
+              }
+            },
+            "bracket_dates": {},
+            "bright_minus_bracket_mjy": null
+          }
+        },
+        {
+          "dates": [
+            "2020-10-01",
+            "2020-10-03",
+            "2020-10-07",
+            "2020-10-09",
+            "2020-10-12"
+          ],
+          "bright_bands": [
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "r"
+          ],
+          "first": "2020-10-01",
+          "last": "2020-10-12",
+          "previous_faint": "2020-09-26",
+          "next_faint": "2020-10-16",
+          "lower_days": 11,
+          "upper_days": 20,
+          "kind": "long",
+          "external": {
+            "bright_dates": {
+              "2020-10-04": {
+                "flux": 0.3428358861297679
+              },
+              "2020-10-07": {
+                "flux": 0.3021473719609197
+              },
+              "2020-10-09": {
+                "flux": 0.20344992129849074
+              },
+              "2020-10-10": {
+                "flux": 0.1772675256729006
+              },
+              "2020-10-11": {
+                "flux": 0.13472424907766417
+              }
+            },
+            "bracket_dates": {
+              "2020-09-26": {
+                "flux": 0.38994446985801867
+              },
+              "2020-10-15": {
+                "flux": 0.21494161392342137
+              }
+            },
+            "bright_minus_bracket_mjy": -0.098993
+          }
+        },
+        {
+          "dates": [
+            "2020-11-25",
+            "2020-11-27",
+            "2020-11-29",
+            "2020-12-01",
+            "2020-12-03",
+            "2020-12-05"
+          ],
+          "bright_bands": [
+            "r",
+            "g",
+            "gr",
+            "gr",
+            "gr",
+            "gr"
+          ],
+          "first": "2020-11-25",
+          "last": "2020-12-05",
+          "previous_faint": "2020-11-21",
+          "next_faint": "2020-12-10",
+          "lower_days": 10,
+          "upper_days": 19,
+          "kind": "long",
+          "external": {
+            "bright_dates": {
+              "2020-11-26": {
+                "flux": 0.18456378493377423
+              },
+              "2020-12-02": {
+                "flux": 0.24494052117061815
+              },
+              "2020-12-04": {
+                "flux": 0.31852695419371235
+              },
+              "2020-12-05": {
+                "flux": 0.4343014867813654
+              }
+            },
+            "bracket_dates": {
+              "2020-11-20": {
+                "flux": 0.040656593353344594
+              }
+            },
+            "bright_minus_bracket_mjy": 0.241077
+          }
+        },
+        {
+          "dates": [
+            "2021-07-06",
+            "2021-07-08",
+            "2021-07-10",
+            "2021-07-12",
+            "2021-07-14",
+            "2021-07-16"
+          ],
+          "bright_bands": [
+            "r",
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "gr"
+          ],
+          "first": "2021-07-06",
+          "last": "2021-07-16",
+          "previous_faint": "2021-06-28",
+          "next_faint": "2021-07-22",
+          "lower_days": 10,
+          "upper_days": 24,
+          "kind": "long",
+          "external": {
+            "bright_dates": {
+              "2021-07-06": {
+                "flux": 0.25055072788838717
+              },
+              "2021-07-09": {
+                "flux": 0.33094784335780286
+              },
+              "2021-07-13": {
+                "flux": 0.2533945774461631
+              },
+              "2021-07-16": {
+                "flux": 0.21107827818774716
+              }
+            },
+            "bracket_dates": {},
+            "bright_minus_bracket_mjy": null
+          }
+        },
+        {
+          "dates": [
+            "2022-08-07",
+            "2022-08-10",
+            "2022-08-12",
+            "2022-08-15",
+            "2022-08-17"
+          ],
+          "bright_bands": [
+            "gr",
+            "r",
+            "r",
+            "gr",
+            "r"
+          ],
+          "first": "2022-08-07",
+          "last": "2022-08-17",
+          "previous_faint": "2022-08-04",
+          "next_faint": "2022-08-22",
+          "lower_days": 10,
+          "upper_days": 18,
+          "kind": "long",
+          "external": {
+            "bright_dates": {
+              "2022-08-08": {
+                "flux": 0.6627575961363742
+              },
+              "2022-08-09": {
+                "flux": 0.679969861281112
+              },
+              "2022-08-10": {
+                "flux": 0.11507571960867294
+              },
+              "2022-08-11": {
+                "flux": -0.10950237565954005
+              },
+              "2022-08-13": {
+                "flux": 0.2914991550021235
+              },
+              "2022-08-15": {
+                "flux": 0.5966125999627626
+              },
+              "2022-08-17": {
+                "flux": 0.30321468942695395
+              }
+            },
+            "bracket_dates": {
+              "2022-08-03": {
+                "flux": 0.019114471081561862
+              },
+              "2022-08-05": {
+                "flux": 0.23516262129168358
+              },
+              "2022-08-22": {
+                "flux": 0.3086313784923177
+              }
+            },
+            "bright_minus_bracket_mjy": 0.068052
+          }
+        }
+      ]
+    },
+    "shallow": {
+      "short": 0,
+      "long": 8,
+      "all_groups": 55,
+      "selected": [
+        {
+          "dates": [
+            "2018-05-20",
+            "2018-05-24",
+            "2018-05-25",
+            "2018-05-30",
+            "2018-05-31",
+            "2018-06-01"
+          ],
+          "bright_bands": [
+            "g",
+            "g",
+            "g",
+            "r",
+            "gr",
+            "r"
+          ],
+          "first": "2018-05-20",
+          "last": "2018-06-01",
+          "previous_faint": "2018-05-14",
+          "next_faint": "2018-06-06",
+          "lower_days": 12,
+          "upper_days": 23,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2018-09-18",
+            "2018-09-19",
+            "2018-09-21",
+            "2018-09-22",
+            "2018-09-23",
+            "2018-09-24",
+            "2018-09-25",
+            "2018-09-26",
+            "2018-09-27",
+            "2018-09-28"
+          ],
+          "bright_bands": [
+            "r",
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "gr"
+          ],
+          "first": "2018-09-18",
+          "last": "2018-09-28",
+          "previous_faint": "2018-09-17",
+          "next_faint": "2018-10-06",
+          "lower_days": 10,
+          "upper_days": 19,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2019-08-31",
+            "2019-09-04",
+            "2019-09-07",
+            "2019-09-10"
+          ],
+          "bright_bands": [
+            "gr",
+            "r",
+            "gr",
+            "gr"
+          ],
+          "first": "2019-08-31",
+          "last": "2019-09-10",
+          "previous_faint": "2019-08-28",
+          "next_faint": "2019-09-15",
+          "lower_days": 10,
+          "upper_days": 18,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2019-11-13",
+            "2019-11-14",
+            "2019-11-16",
+            "2019-11-17",
+            "2019-11-18",
+            "2019-11-19",
+            "2019-11-24",
+            "2019-11-25"
+          ],
+          "bright_bands": [
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "r"
+          ],
+          "first": "2019-11-13",
+          "last": "2019-11-25",
+          "previous_faint": "2019-11-11",
+          "next_faint": "2019-12-02",
+          "lower_days": 12,
+          "upper_days": 21,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2020-10-01",
+            "2020-10-03",
+            "2020-10-04",
+            "2020-10-07",
+            "2020-10-09",
+            "2020-10-12"
+          ],
+          "bright_bands": [
+            "gr",
+            "gr",
+            "g",
+            "gr",
+            "gr",
+            "gr"
+          ],
+          "first": "2020-10-01",
+          "last": "2020-10-12",
+          "previous_faint": "2020-09-26",
+          "next_faint": "2020-10-16",
+          "lower_days": 11,
+          "upper_days": 20,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2020-11-25",
+            "2020-11-27",
+            "2020-11-29",
+            "2020-12-01",
+            "2020-12-03",
+            "2020-12-05"
+          ],
+          "bright_bands": [
+            "gr",
+            "g",
+            "gr",
+            "gr",
+            "gr",
+            "gr"
+          ],
+          "first": "2020-11-25",
+          "last": "2020-12-05",
+          "previous_faint": "2020-11-21",
+          "next_faint": "2020-12-10",
+          "lower_days": 10,
+          "upper_days": 19,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2021-07-06",
+            "2021-07-08",
+            "2021-07-10",
+            "2021-07-12",
+            "2021-07-14",
+            "2021-07-16",
+            "2021-07-19"
+          ],
+          "bright_bands": [
+            "gr",
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "gr",
+            "r"
+          ],
+          "first": "2021-07-06",
+          "last": "2021-07-19",
+          "previous_faint": "2021-06-28",
+          "next_faint": "2021-07-22",
+          "lower_days": 13,
+          "upper_days": 24,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2022-08-07",
+            "2022-08-10",
+            "2022-08-12",
+            "2022-08-15",
+            "2022-08-17"
+          ],
+          "bright_bands": [
+            "gr",
+            "r",
+            "r",
+            "gr",
+            "r"
+          ],
+          "first": "2022-08-07",
+          "last": "2022-08-17",
+          "previous_faint": "2022-08-04",
+          "next_faint": "2022-08-22",
+          "lower_days": 10,
+          "upper_days": 18,
+          "kind": "long"
+        }
+      ]
+    },
+    "deep": {
+      "short": 0,
+      "long": 0,
+      "all_groups": 27,
+      "selected": []
+    },
+    "tight_gap": {
+      "short": 0,
+      "long": 5,
+      "all_groups": 51,
+      "selected": [
+        {
+          "dates": [
+            "2018-09-18",
+            "2018-09-19",
+            "2018-09-21",
+            "2018-09-22",
+            "2018-09-23",
+            "2018-09-24",
+            "2018-09-25",
+            "2018-09-26",
+            "2018-09-27",
+            "2018-09-28"
+          ],
+          "bright_bands": [
+            "r",
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "r"
+          ],
+          "first": "2018-09-18",
+          "last": "2018-09-28",
+          "previous_faint": "2018-09-17",
+          "next_faint": "2018-10-06",
+          "lower_days": 10,
+          "upper_days": 19,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2020-10-01",
+            "2020-10-03",
+            "2020-10-07",
+            "2020-10-09",
+            "2020-10-12"
+          ],
+          "bright_bands": [
+            "gr",
+            "gr",
+            "gr",
+            "gr",
+            "r"
+          ],
+          "first": "2020-10-01",
+          "last": "2020-10-12",
+          "previous_faint": "2020-09-26",
+          "next_faint": "2020-10-16",
+          "lower_days": 11,
+          "upper_days": 20,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2020-11-25",
+            "2020-11-27",
+            "2020-11-29",
+            "2020-12-01",
+            "2020-12-03",
+            "2020-12-05"
+          ],
+          "bright_bands": [
+            "r",
+            "g",
+            "gr",
+            "gr",
+            "gr",
+            "gr"
+          ],
+          "first": "2020-11-25",
+          "last": "2020-12-05",
+          "previous_faint": "2020-11-21",
+          "next_faint": "2020-12-10",
+          "lower_days": 10,
+          "upper_days": 19,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2021-07-06",
+            "2021-07-08",
+            "2021-07-10",
+            "2021-07-12",
+            "2021-07-14",
+            "2021-07-16"
+          ],
+          "bright_bands": [
+            "r",
+            "gr",
+            "gr",
+            "r",
+            "gr",
+            "gr"
+          ],
+          "first": "2021-07-06",
+          "last": "2021-07-16",
+          "previous_faint": "2021-06-28",
+          "next_faint": "2021-07-22",
+          "lower_days": 10,
+          "upper_days": 24,
+          "kind": "long"
+        },
+        {
+          "dates": [
+            "2022-08-07",
+            "2022-08-10",
+            "2022-08-12",
+            "2022-08-15",
+            "2022-08-17"
+          ],
+          "bright_bands": [
+            "gr",
+            "r",
+            "r",
+            "gr",
+            "r"
+          ],
+          "first": "2022-08-07",
+          "last": "2022-08-17",
+          "previous_faint": "2022-08-04",
+          "next_faint": "2022-08-22",
+          "lower_days": 10,
+          "upper_days": 18,
+          "kind": "long"
+        }
+      ]
+    }
+  },
+  "chen_forecast": {
+    "g": {
+      "training_dates": 139,
+      "all_dates_phase_difference_resultant": 0.70853,
+      "scores": {
+        "chen_r": {
+          "period_days": 24.0599,
+          "later": {
+            "n": 154,
+            "start": "2020-01-01",
+            "end": "2023-12-18",
+            "error_reduction": -0.005274,
+            "spearman": 0.075857,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 60,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.049633,
+            "spearman": -0.019672,
+            "passes": false
+          }
+        },
+        "chen_g": {
+          "period_days": 0.96,
+          "later": {
+            "n": 154,
+            "start": "2020-01-01",
+            "end": "2023-12-18",
+            "error_reduction": 0.025408,
+            "spearman": 0.247309,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 60,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.217285,
+            "spearman": -0.193165,
+            "passes": false
+          }
+        },
+        "chen_g_daily_alias": {
+          "period_days": 23.999999999999957,
+          "later": {
+            "n": 154,
+            "start": "2020-01-01",
+            "end": "2023-12-18",
+            "error_reduction": 0.001657,
+            "spearman": 0.127342,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 60,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.160802,
+            "spearman": -0.288024,
+            "passes": false
+          }
+        },
+        "chen_r_daily_alias": {
+          "period_days": 0.9600956109162446,
+          "later": {
+            "n": 154,
+            "start": "2020-01-01",
+            "end": "2023-12-18",
+            "error_reduction": -0.015003,
+            "spearman": 0.148022,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 60,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.161559,
+            "spearman": -0.075743,
+            "passes": false
+          }
+        },
+        "blind": {
+          "period_days": 0.958791594,
+          "later": {
+            "n": 154,
+            "start": "2020-01-01",
+            "end": "2023-12-18",
+            "error_reduction": -0.123769,
+            "spearman": 0.046922,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 60,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.110613,
+            "spearman": 0.048569,
+            "passes": false
+          }
+        },
+        "blind_daily_alias": {
+          "period_days": 24.849895451,
+          "later": {
+            "n": 154,
+            "start": "2020-01-01",
+            "end": "2023-12-18",
+            "error_reduction": 0.025704,
+            "spearman": 0.242791,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 60,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": 0.111043,
+            "spearman": 0.318588,
+            "passes": false
+          }
+        }
+      }
+    },
+    "r": {
+      "training_dates": 230,
+      "all_dates_phase_difference_resultant": 0.71225,
+      "scores": {
+        "chen_r": {
+          "period_days": 24.0599,
+          "later": {
+            "n": 240,
+            "start": "2020-01-05",
+            "end": "2023-12-13",
+            "error_reduction": 0.016515,
+            "spearman": 0.123868,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 91,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.064748,
+            "spearman": -0.10551,
+            "passes": false
+          }
+        },
+        "chen_g": {
+          "period_days": 0.96,
+          "later": {
+            "n": 240,
+            "start": "2020-01-05",
+            "end": "2023-12-13",
+            "error_reduction": -0.000737,
+            "spearman": 0.087279,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 91,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.067805,
+            "spearman": 0.016356,
+            "passes": false
+          }
+        },
+        "chen_g_daily_alias": {
+          "period_days": 23.999999999999957,
+          "later": {
+            "n": 240,
+            "start": "2020-01-05",
+            "end": "2023-12-13",
+            "error_reduction": 0.008668,
+            "spearman": 0.062466,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 91,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": 0.035067,
+            "spearman": 0.215815,
+            "passes": false
+          }
+        },
+        "chen_r_daily_alias": {
+          "period_days": 0.9600956109162446,
+          "later": {
+            "n": 240,
+            "start": "2020-01-05",
+            "end": "2023-12-13",
+            "error_reduction": -0.0159,
+            "spearman": 0.064381,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 91,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.127011,
+            "spearman": -0.052492,
+            "passes": false
+          }
+        },
+        "blind": {
+          "period_days": 0.958791594,
+          "later": {
+            "n": 240,
+            "start": "2020-01-05",
+            "end": "2023-12-13",
+            "error_reduction": -0.001183,
+            "spearman": 0.1897,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 91,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.09865,
+            "spearman": 0.177926,
+            "passes": false
+          }
+        },
+        "blind_daily_alias": {
+          "period_days": 24.849895451,
+          "later": {
+            "n": 240,
+            "start": "2020-01-05",
+            "end": "2023-12-13",
+            "error_reduction": 0.037671,
+            "spearman": 0.218207,
+            "passes": false
+          },
+          "post_anchor": {
+            "n": 91,
+            "start": "2024-07-11",
+            "end": "2025-10-20",
+            "error_reduction": -0.024938,
+            "spearman": 0.210225,
+            "passes": false
+          }
+        }
+      }
+    }
+  },
+  "chen_windows_days": [
+    [
+      10,
+      14
+    ],
+    [
+      22,
+      26
+    ],
+    [
+      34,
+      38
+    ]
+  ],
+  "chen_lags": {
+    "g": {
+      "2018": {
+        "nights": 81,
+        "anchors": 26,
+        "delta_mjy": [
+          0.043438,
+          0.018757,
+          0.070436
+        ],
+        "middle_lower": true
+      },
+      "2019": {
+        "nights": 58,
+        "anchors": 10,
+        "delta_mjy": [
+          0.070177,
+          0.041721,
+          0.020923
+        ],
+        "middle_lower": false
+      },
+      "2020": {
+        "nights": 47,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      },
+      "2021": {
+        "nights": 31,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      },
+      "2022": {
+        "nights": 31,
+        "anchors": 7,
+        "delta_mjy": [
+          0.07505,
+          0.020427,
+          0.054622
+        ],
+        "middle_lower": true
+      },
+      "2023": {
+        "nights": 45,
+        "anchors": 19,
+        "delta_mjy": [
+          0.041692,
+          0.03731,
+          0.030842
+        ],
+        "middle_lower": false
+      },
+      "2024": {
+        "nights": 3,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      }
+    },
+    "r": {
+      "2018": {
+        "nights": 131,
+        "anchors": 83,
+        "delta_mjy": [
+          0.049867,
+          0.041933,
+          0.056221
+        ],
+        "middle_lower": true
+      },
+      "2019": {
+        "nights": 99,
+        "anchors": 52,
+        "delta_mjy": [
+          0.068197,
+          0.06137,
+          0.057447
+        ],
+        "middle_lower": false
+      },
+      "2020": {
+        "nights": 75,
+        "anchors": 33,
+        "delta_mjy": [
+          0.128393,
+          0.052134,
+          0.067772
+        ],
+        "middle_lower": true
+      },
+      "2021": {
+        "nights": 57,
+        "anchors": 21,
+        "delta_mjy": [
+          0.114031,
+          0.070527,
+          0.097136
+        ],
+        "middle_lower": true
+      },
+      "2022": {
+        "nights": 51,
+        "anchors": 21,
+        "delta_mjy": [
+          0.083336,
+          0.05547,
+          0.087136
+        ],
+        "middle_lower": true
+      },
+      "2023": {
+        "nights": 57,
+        "anchors": 34,
+        "delta_mjy": [
+          0.068761,
+          0.063551,
+          0.04515
+        ],
+        "middle_lower": false
+      },
+      "2024": {
+        "nights": 9,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      }
+    },
+    "asas": {
+      "2019": {
+        "nights": 94,
+        "anchors": 28,
+        "delta_mjy": [
+          0.134517,
+          0.128589,
+          0.10758
+        ],
+        "middle_lower": false
+      },
+      "2020": {
+        "nights": 76,
+        "anchors": 49,
+        "delta_mjy": [
+          0.107876,
+          0.105478,
+          0.089045
+        ],
+        "middle_lower": false
+      },
+      "2021": {
+        "nights": 80,
+        "anchors": 49,
+        "delta_mjy": [
+          0.092938,
+          0.121875,
+          0.117766
+        ],
+        "middle_lower": false
+      },
+      "2022": {
+        "nights": 88,
+        "anchors": 44,
+        "delta_mjy": [
+          0.134213,
+          0.104705,
+          0.077543
+        ],
+        "middle_lower": false
+      },
+      "2023": {
+        "nights": 80,
+        "anchors": 49,
+        "delta_mjy": [
+          0.089759,
+          0.110761,
+          0.109243
+        ],
+        "middle_lower": false
+      },
+      "2024": {
+        "nights": 13,
+        "anchors": 0,
+        "delta_mjy": null,
+        "middle_lower": false
+      }
+    }
+  }
+}

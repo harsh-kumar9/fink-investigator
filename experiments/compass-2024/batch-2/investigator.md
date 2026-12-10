@@ -1,0 +1,7 @@
+# Independent first reading
+
+I assessed the three frozen packets before viewing follow-up photometry, catalog crossmatches or another review.
+
+* **ZTF18aaaxsnp.** Positive residuals dominate in both filters for six years. A known eclipsing system could look bright in difference photometry when it is out of eclipse and the reference includes the eclipse. Alternatively the bright dates could trace discrete accretion episodes. Test the prior ephemeris against direct photometry, check the eclipse depths and widths, and measure whether bright excursions persist outside the eclipses.
+* **ZTF24aaktwky.** The positive green and red detections across eleven days appear consistent with a Galactic accretion outburst. The broker supplies a cataclysmic-variable label, and an association still needs a position and an actual source record. Direct quiescent measurements or sufficiently deep earlier upper limits could establish the amplitude and place a bound on the onset. Published observer records might already cover the April or May peak.
+* **ZTF18abckrpd.** The July anchor is positive in green. The fading selection instead comes from earlier negative red residuals through 27 June. In red there are 66 positive and 70 negative dates, so a recurring brightness variation or a moving or blended neighbor could produce the selection. Check for a fixed point source with the same positive and negative residual centroids and a repeatable pattern in direct red measurements.

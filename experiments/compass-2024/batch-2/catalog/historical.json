@@ -1,0 +1,224 @@
+{
+  "MGAB-V562": {
+    "sources_5arcsec": [
+      {
+        "objID": "180800070232058790",
+        "raMean": "7.02319673",
+        "decMean": "60.67338018",
+        "nDetections": "0",
+        "separation_arcsec": 4.688
+      },
+      {
+        "objID": "180800070227497256",
+        "raMean": "7.0226972561380805",
+        "decMean": "60.6720925295006",
+        "nDetections": "48",
+        "separation_arcsec": 0.145
+      },
+      {
+        "objID": "180800070226807673",
+        "raMean": "7.02265429",
+        "decMean": "60.6724516",
+        "nDetections": "1",
+        "separation_arcsec": 1.305
+      },
+      {
+        "objID": "180800070205108040",
+        "raMean": "7.020362696819312",
+        "decMean": "60.67273961890886",
+        "nDetections": "21",
+        "separation_arcsec": 4.853
+      }
+    ],
+    "measurements": {
+      "180800070227497256": {
+        "strict": {
+          "accepted_exposures": 38,
+          "nights": 22,
+          "days_with_2filters": 3,
+          "distinct_date_pairs_with_2_shared_filters": 1,
+          "one_to_ten_day_pairs_with_2_shared_filters": 0,
+          "qualifying_pairs": [],
+          "single_filter_ranges": {
+            "g": {
+              "dates": 3,
+              "brightest": [
+                19.217690364184783,
+                0.04509548909471927,
+                55453
+              ],
+              "faintest": [
+                21.213371865066406,
+                0.09880070003298855,
+                56595
+              ],
+              "span_mag": 1.996
+            },
+            "r": {
+              "dates": 4,
+              "brightest": [
+                18.44730828017698,
+                0.014589225066051894,
+                56602
+              ],
+              "faintest": [
+                20.208311684913973,
+                0.06449837850378695,
+                55823
+              ],
+              "span_mag": 1.761
+            },
+            "i": {
+              "dates": 7,
+              "brightest": [
+                17.88971388742781,
+                0.02215219450316472,
+                55079
+              ],
+              "faintest": [
+                19.539587540936754,
+                0.04214348151150004,
+                55460
+              ],
+              "span_mag": 1.65
+            },
+            "z": {
+              "dates": 5,
+              "brightest": [
+                17.828859967061835,
+                0.019182574896608955,
+                56146
+              ],
+              "faintest": [
+                19.272848392421086,
+                0.07121514112980212,
+                56257
+              ],
+              "span_mag": 1.444
+            },
+            "y": {
+              "dates": 6,
+              "brightest": [
+                17.71888332105987,
+                0.041963849332239525,
+                56146
+              ],
+              "faintest": [
+                19.25940071453779,
+                0.09244042143437683,
+                56826
+              ],
+              "span_mag": 1.541
+            }
+          }
+        },
+        "relaxed": {
+          "accepted_exposures": 43,
+          "nights": 24,
+          "days_with_2filters": 4,
+          "distinct_date_pairs_with_2_shared_filters": 3,
+          "one_to_ten_day_pairs_with_2_shared_filters": 0,
+          "qualifying_pairs": [],
+          "single_filter_ranges": {
+            "g": {
+              "dates": 5,
+              "brightest": [
+                19.287412337769446,
+                0.18297565837623717,
+                55453
+              ],
+              "faintest": [
+                21.806732264351485,
+                0.20457466599350682,
+                56240
+              ],
+              "span_mag": 2.519
+            },
+            "r": {
+              "dates": 4,
+              "brightest": [
+                18.44730828017698,
+                0.014589225066051894,
+                56602
+              ],
+              "faintest": [
+                20.208311684913973,
+                0.06449837850378695,
+                55823
+              ],
+              "span_mag": 1.761
+            },
+            "i": {
+              "dates": 7,
+              "brightest": [
+                17.903544041014413,
+                0.02226726370947458,
+                55079
+              ],
+              "faintest": [
+                19.539587540936754,
+                0.04214348151150004,
+                55460
+              ],
+              "span_mag": 1.636
+            },
+            "z": {
+              "dates": 6,
+              "brightest": [
+                17.828859967061835,
+                0.019182574896608955,
+                56146
+              ],
+              "faintest": [
+                19.272848392421086,
+                0.07121514112980212,
+                56257
+              ],
+              "span_mag": 1.444
+            },
+            "y": {
+              "dates": 6,
+              "brightest": [
+                17.71888332105987,
+                0.041963849332239525,
+                56146
+              ],
+              "faintest": [
+                19.25940071453779,
+                0.09244042143437683,
+                56826
+              ],
+              "span_mag": 1.541
+            }
+          }
+        }
+      }
+    },
+    "strict_single_night_test": [
+      {
+        "mjd": 55460,
+        "difference_from_other_nights_mag": {
+          "r": 1.217,
+          "i": 0.1208
+        },
+        "passes": false
+      },
+      {
+        "mjd": 56146,
+        "difference_from_other_nights_mag": {
+          "z": -1.0051,
+          "y": -0.7617
+        },
+        "passes": false
+      },
+      {
+        "mjd": 56498,
+        "difference_from_other_nights_mag": {
+          "z": 1.0863,
+          "y": 0.9933
+        },
+        "passes": false
+      }
+    ]
+  }
+}

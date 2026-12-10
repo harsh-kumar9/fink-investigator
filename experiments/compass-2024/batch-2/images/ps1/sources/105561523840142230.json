@@ -1,0 +1,5 @@
+{
+  "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?objID=105561523840142230&columns=%5BobjID%2CdetectID%2CfilterID%2CobsTime%2Cra%2Cdec%2CpsfFlux%2CpsfFluxErr%2CpsfQfPerfect%2CinfoFlag%2CinfoFlag2%2CinfoFlag3%5D&pagesize=1000",
+  "sha256_uncompressed": "bedea45081689487c12bca56e6b3b82ba5839c0add29088be3bf44ca0e6a5464",
+  "retrieved_utc": "2026-11-26T07:05:04+00:00"
+}

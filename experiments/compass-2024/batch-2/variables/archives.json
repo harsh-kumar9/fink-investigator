@@ -1,0 +1,120 @@
+{
+  "ZTF18aaaxsnp": {
+    "asas_cone": [
+      {
+        "asas_sn_id": 223338916081,
+        "ra_deg": 124.17129728,
+        "dec_deg": 10.3421644,
+        "catalog_sources": [
+          "stellar_main",
+          "tic",
+          "aavsovsx"
+        ],
+        "__index_level_0__": 0,
+        "separation_arcsec": 0.33941
+      }
+    ],
+    "asas_observations": 1283,
+    "asas_nights": 1103,
+    "asas_first": "2012-01-29",
+    "asas_last": "2025-02-22",
+    "all_tess_sectors": [
+      7,
+      34,
+      44,
+      45,
+      46,
+      61,
+      71,
+      72,
+      88,
+      1751
+    ],
+    "tess": [
+      {
+        "sector": 7,
+        "n": 1086,
+        "start": "2019-01-08",
+        "end": "2019-02-01",
+        "xy": [
+          4.6412694689492975,
+          4.351539731264112
+        ],
+        "cadence_minutes": 30.0
+      },
+      {
+        "sector": 34,
+        "n": 3372,
+        "start": "2021-01-14",
+        "end": "2021-02-08",
+        "xy": [
+          4.48344027469595,
+          4.392991801800503
+        ],
+        "cadence_minutes": 10.0
+      },
+      {
+        "sector": 44,
+        "n": 3261,
+        "start": "2021-10-12",
+        "end": "2021-11-05",
+        "xy": [
+          4.466695417014414,
+          4.419539491788579
+        ],
+        "cadence_minutes": 10.001
+      },
+      {
+        "sector": 45,
+        "n": 3121,
+        "start": "2021-11-07",
+        "end": "2021-12-02",
+        "xy": [
+          4.909559507089064,
+          4.559153927536654
+        ],
+        "cadence_minutes": 10.001
+      },
+      {
+        "sector": 46,
+        "n": 3320,
+        "start": "2021-12-03",
+        "end": "2021-12-30",
+        "xy": [
+          4.233917469948951,
+          4.5944737501912565
+        ],
+        "cadence_minutes": 10.001
+      },
+      {
+        "sector": 61,
+        "n": 10174,
+        "start": "2023-01-18",
+        "end": "2023-02-12",
+        "xy": [
+          4.822769716161909,
+          4.613567914013367
+        ],
+        "cadence_minutes": 3.333
+      }
+    ]
+  },
+  "ZTF18abckrpd": {
+    "asas_cone": [
+      {
+        "asas_sn_id": 661428944226,
+        "ra_deg": 7.02269,
+        "dec_deg": 60.67209,
+        "catalog_sources": [
+          "aavsovsx"
+        ],
+        "__index_level_0__": 0,
+        "separation_arcsec": 0.15801
+      }
+    ],
+    "asas_observations": 736,
+    "asas_nights": 729,
+    "asas_first": "2014-12-17",
+    "asas_last": "2025-06-15"
+  }
+}

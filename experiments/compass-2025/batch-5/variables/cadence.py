@@ -36,14 +36,14 @@ def daily(rows):
     return {d: median(v) for d, v in sorted(by.items())}
 
 
-def lag(values):
+def lag(values, windows=LAGS):
     out = {}
     for yr in sorted({d.year for d in values}):
         dd = sorted(d for d in values if d.year == yr)
         bundles = defaultdict(lambda: [[], [], []])
         for a, b in combinations(dd, 2):
             days = (b - a).days
-            for i, (lo, hi) in enumerate(LAGS):
+            for i, (lo, hi) in enumerate(windows):
                 if lo <= days <= hi:
                     bundles[a][i].append(abs(values[a] - values[b]))
         scores = [list(map(median, v)) for v in bundles.values() if all(v)]
